@@ -23,9 +23,10 @@ async function renderChrome() {
   if (!site) return
   document.title = site.title ?? 'Forums'
   document.getElementById('siteTitle').textContent = site.title ?? 'Forums'
-  document.getElementById('navLeft').innerHTML = (site.nav?.left ?? []).map(navLink).join('')
-  document.getElementById('navRight').innerHTML = (site.nav?.right ?? []).map(navLink).join('')
-  document.getElementById('siteFooter').textContent = site.footer ?? ''
+  document.getElementById('siteTagline').textContent = site.tagline ?? ''
+  const links = site.nav ?? []
+  document.getElementById('navLinks').innerHTML = links.map(navLink).join('<span class="nav-sep">|</span>')
+  document.getElementById('siteFooter').innerHTML = [site.footer, site.poweredBy].filter(Boolean).map(esc).join('<br>')
   markActive()
 }
 
