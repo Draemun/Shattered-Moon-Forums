@@ -1,0 +1,40 @@
+{
+  "id": "merchant-guild/bridgetown-price-board",
+  "board": "merchant-guild",
+  "title": "Price board - Bridgetown market, spring",
+  "posts": [
+    {
+      "id": "1",
+      "author": "bridgetown_bargains",
+      "date": "2006-04-15T10:10:10",
+      "text": "Oran: 3 credits a dozen. Pecha: 5. Rawst: 6, short supply, the Keshari growers had a bad frost.\n\nRope: up. Lamp oil: way up, thank the trouble up north. Iron: don't ask.",
+      "agree": 20,
+      "disagree": 1
+    },
+    {
+      "id": "2",
+      "author": "copperscale",
+      "date": "2006-04-15T11:30:22",
+      "text": "Guild rate on iron for registered members is posted at the hall. Non-members pay the street price. Register.",
+      "agree": 6,
+      "disagree": 12
+    },
+    {
+      "id": "3",
+      "author": "bridgetown_bargains",
+      "date": "2006-04-15T11:42:57",
+      "text": "Registering costs more than the iron.",
+      "agree": 29,
+      "disagree": 0,
+      "replyTo": "2"
+    },
+    {
+      "id": "4",
+      "author": "copperscale",
+      "date": "2006-04-15T12:01:33",
+      "text": "Then you have learned the first lesson of trade.",
+      "agree": 18,
+      "disagree": 9
+    }
+  ]
+}

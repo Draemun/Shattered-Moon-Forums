@@ -17,9 +17,9 @@ function lastPostCell(thread, profiles) {
 function boardRow(board, threads, profiles, alt) {
   const stats = boardStats(board, threads)
   return `<tr>
-    <td class="${alt ? 'alt2' : 'alt1'} board-icon"><div class="folder${stats.threads ? ' folder-new' : ''}"></div></td>
+    <td class="${alt ? 'alt2' : 'alt1'} board-icon"><div class="folder${board.archived ? ' folder-locked' : stats.threads ? ' folder-new' : ''}"></div></td>
     <td class="${alt ? 'alt2' : 'alt1'} board-name">
-      <a href="#board/${esc(board.slug)}"><b>${esc(board.title)}</b></a>
+      <a href="#board/${esc(board.slug)}"><b>${esc(board.title)}</b></a>${board.archived ? ' <span class="archived-tag">[Archived]</span>' : ''}
       ${board.description ? `<div class="smallfont">${esc(board.description)}</div>` : ''}
     </td>
     <td class="${alt ? 'alt1' : 'alt2'} num col-threads">${stats.threads}</td>
@@ -73,16 +73,16 @@ function homeView({ site, boards, profiles, threads }) {
     ${statsBox(site, profiles, threads)}`
 }
 
-function threadRow(thread, profiles, alt) {
+function threadRow(thread, profiles, alt, locked = false) {
   const a = alt ? 'alt2' : 'alt1'
   const b = alt ? 'alt1' : 'alt2'
   return `<tr>
-    <td class="${a} board-icon"><div class="folder${thread.pinned ? ' folder-sticky' : ''}"></div></td>
+    <td class="${a} board-icon"><div class="folder${locked ? ' folder-locked' : thread.pinned ? ' folder-sticky' : ''}"></div></td>
     <td class="${b} thread-name">
-      ${thread.pinned ? '<span class="sticky-tag">Sticky:</span> ' : ''}<a href="#thread/${esc(thread.id)}"><b>${esc(thread.title)}</b></a>
+      ${thread.pinned ? '<span class="sticky-tag">Sticky:</span> ' : ''}<a href="#thread/${esc(thread.id)}"${thread.corrupted ? ' class="title-corrupt"' : ''}><b>${esc(thread.title)}</b></a>
       <div class="smallfont">${userLink(profiles, thread.author)}</div>
     </td>
-    <td class="${a} col-last"><div class="smallfont">${formatDate(thread.lastDate ?? thread.date)}<br>by ${userLink(profiles, thread.lastAuthor ?? thread.author)}</div></td>
+    <td class="${a} col-last"><div class="smallfont">${thread.lastDate || thread.date ? formatDate(thread.lastDate ?? thread.date) : '????/??/??'}<br>by ${userLink(profiles, thread.lastAuthor ?? thread.author)}</div></td>
     <td class="${b} num col-replies">${Number(thread.replies) || 0}</td>
     <td class="${a} num col-rating">${rating(thread.agree, thread.disagree)}</td>
   </tr>`
@@ -99,7 +99,8 @@ function boardView({ board, profiles, threads }) {
         <td class="num col-replies">Replies</td>
         <td class="num col-rating">Rating</td>
       </tr>
-      ${own.length ? own.map((t, i) => threadRow(t, profiles, i % 2 === 1)).join('') : '<tr><td class="alt1 empty-row" colspan="5">There are no threads in this forum yet.</td></tr>'}
+      ${board.archived ? '<tr><td class="alt2 archived-note" colspan="5">This forum has been archived. Its threads can be read, but no new posts can be made.</td></tr>' : ''}
+      ${own.length ? own.map((t, i) => threadRow(t, profiles, i % 2 === 1, board.archived)).join('') : '<tr><td class="alt1 empty-row" colspan="5">There are no threads in this forum yet.</td></tr>'}
     </table>`
 }
 

@@ -1,0 +1,40 @@
+{
+  "id": "healers-guild/heal-bell-or-aromatherapy",
+  "board": "healers-guild",
+  "title": "Heal Bell or Aromatherapy for clinic use?",
+  "posts": [
+    {
+      "id": "1",
+      "author": "nurse_pim",
+      "date": "2006-05-10T14:00:00",
+      "text": "Settling an argument with Aster. For a waiting room full of mixed cases, Heal Bell or Aromatherapy?",
+      "agree": 12,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "fieldmedic_aster",
+      "date": "2006-05-10T14:20:41",
+      "text": "Aromatherapy. Quiet, gentle, doesn't wake the Snorlax in bed 3.",
+      "agree": 15,
+      "disagree": 2
+    },
+    {
+      "id": "3",
+      "author": "nurse_pim",
+      "date": "2006-05-10T14:22:05",
+      "text": "Heal Bell reaches further, and it settles people. Not just the poison and burns. The panicking ones go calm.",
+      "agree": 19,
+      "disagree": 0,
+      "replyTo": "2"
+    },
+    {
+      "id": "4",
+      "author": "mendinghands",
+      "date": "2006-05-10T15:00:00",
+      "text": "Both, depending, and stop arguing in the supply room.\n\nPim is right about one thing. A good Heal Bell doesn't only fix the body. People hold on to themselves better after one. I've never seen it written down anywhere, but I've seen it.",
+      "agree": 34,
+      "disagree": 0
+    }
+  ]
+}

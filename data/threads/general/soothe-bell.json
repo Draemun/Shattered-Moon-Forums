@@ -1,0 +1,74 @@
+{
+  "id": "general/soothe-bell",
+  "board": "general",
+  "title": "does anyone else hear a bell at night",
+  "posts": [
+    {
+      "id": "1",
+      "author": "fernleaf",
+      "date": "2021-12-06T23:30:14",
+      "text": "theres a bell ringing near canopy district every night. small one, like a soothe bell. no one is ringing it, ive walked every street",
+      "agree": 9,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "keshari_kev",
+      "date": "2021-12-07T00:12:55",
+      "text": "heard it too. i walked toward it for an hour and it stayed the same distance the whole time",
+      "agree": 13,
+      "disagree": 0,
+      "replyTo": "1"
+    },
+    {
+      "id": "3",
+      "author": "oldmanroot",
+      "date": "2021-12-07T07:40:20",
+      "text": "soothe bells are supposed to calm you down. this one doesnt",
+      "agree": 18,
+      "disagree": 0
+    },
+    {
+      "id": "4",
+      "author": "tailwind_tal",
+      "date": "2021-12-08T21:05:33",
+      "text": "heard it from the air last night. 300 feet up. theres nothing up there to ring",
+      "agree": 15,
+      "disagree": 0
+    },
+    {
+      "id": "5",
+      "author": "fernleaf",
+      "date": "2021-12-12T02:18:47",
+      "text": "it was louder tonight\n\nit doesnt sound soothing anymore. it sounds like its bending",
+      "agree": 21,
+      "disagree": 0
+    },
+    {
+      "id": "6",
+      "author": "shadowpaw99",
+      "date": "2021-12-12T02:30:09",
+      "text": "stop i can hear it from veldenroot now",
+      "agree": 10,
+      "disagree": 0,
+      "replyTo": "5"
+    },
+    {
+      "id": "7",
+      "author": "fernleaf",
+      "date": "2021-12-29T04:04:04",
+      "corrupted": "partial",
+      "text": "it hasnt stopped ▒▒▒▒▒▒▒ three days ▒▒▒▒▒▒▒▒ the walls are ▒▒▒▒ curved ▒▒▒▒▒▒▒ in the tunnel ▒▒▒▒ it rings when he ▒▒▒▒▒",
+      "agree": 0,
+      "disagree": 0
+    },
+    {
+      "id": "8",
+      "author": "▒▒▒▒▒▒",
+      "corrupted": "unreadable",
+      "text": "",
+      "agree": 0,
+      "disagree": 0
+    }
+  ]
+}

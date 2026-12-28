@@ -1,0 +1,67 @@
+{
+  "id": "builders-guild/archway-cracks",
+  "board": "builders-guild",
+  "title": "Cracks in the Archway",
+  "posts": [
+    {
+      "id": "1",
+      "author": "quarry_bess",
+      "date": "2006-10-14T10:00:00",
+      "text": "Inspected the Archway yesterday. There are hairline cracks along the north face.\n\nHere's the strange part. The stone isn't from any quarry I know. Not ours, not Keshari, not the north. I've worked rock for thirty years and I can't tell you where it came from.",
+      "agree": 30,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "archivist_quill",
+      "date": "2006-10-14T12:05:51",
+      "text": "Nobody knows who built the Archway. It is the oldest standing structure we have records of, and the records only say it was already old.",
+      "agree": 25,
+      "disagree": 0,
+      "replyTo": "1"
+    },
+    {
+      "id": "3",
+      "author": "stonemason_garr",
+      "date": "2006-10-14T13:30:00",
+      "text": "Then we fix it with care and we do not pretend we understand it.",
+      "agree": 34,
+      "disagree": 0
+    },
+    {
+      "id": "4",
+      "author": "quarry_bess",
+      "date": "2006-10-20T09:40:27",
+      "text": "Update. The cracks are gone. I didn't fill them. Nobody did. I checked the chalk marks, they're still there, right next to stone that isn't cracked anymore.",
+      "agree": 41,
+      "disagree": 1
+    },
+    {
+      "id": "5",
+      "author": "beamsandbolts",
+      "date": "2006-10-20T10:00:00",
+      "text": "Second inspector?",
+      "agree": 19,
+      "disagree": 0,
+      "replyTo": "4"
+    },
+    {
+      "id": "6",
+      "author": "quarry_bess",
+      "date": "2006-10-20T10:02:15",
+      "text": "Garr. He saw it too. He's not talking about it.",
+      "agree": 28,
+      "disagree": 0,
+      "replyTo": "5"
+    },
+    {
+      "id": "7",
+      "author": "quarry_bess",
+      "date": "2021-12-29T06:00:00",
+      "corrupted": "partial",
+      "text": "The Archway is ▒▒▒▒▒ standing. Everything around it ▒▒▒▒▒▒▒▒▒▒ it is the only ▒▒▒▒▒ that is not moving",
+      "agree": 0,
+      "disagree": 0
+    }
+  ]
+}

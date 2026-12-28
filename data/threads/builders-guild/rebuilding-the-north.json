@@ -1,0 +1,41 @@
+{
+  "id": "builders-guild/rebuilding-the-north",
+  "board": "builders-guild",
+  "title": "Rebuilding the north - volunteers",
+  "posts": [
+    {
+      "id": "1",
+      "author": "beamsandbolts",
+      "date": "2013-08-01T07:30:00",
+      "text": "The council has finally signed off on rebuilding the northern villages. We need crews from September. Housing first, then the water lines, then the roads.\n\nSecond inspector on everything. You know the rule.",
+      "agree": 37,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "northcamp_ula",
+      "date": "2013-08-01T12:40:09",
+      "text": "Build them where they were. Please. Not where the new route map wants them.",
+      "agree": 61,
+      "disagree": 0,
+      "replyTo": "1"
+    },
+    {
+      "id": "3",
+      "author": "beamsandbolts",
+      "date": "2013-08-01T13:10:44",
+      "text": "I'll take that to the council in writing. Twice.",
+      "agree": 44,
+      "disagree": 0,
+      "replyTo": "2"
+    },
+    {
+      "id": "4",
+      "author": "quarry_bess",
+      "date": "2013-08-02T08:00:00",
+      "text": "North quarry is open again. Granite is free for any house going back where it was.",
+      "agree": 52,
+      "disagree": 0
+    }
+  ]
+}

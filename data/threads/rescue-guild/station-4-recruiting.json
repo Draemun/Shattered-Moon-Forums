@@ -1,0 +1,49 @@
+{
+  "id": "rescue-guild/station-4-recruiting",
+  "board": "rescue-guild",
+  "title": "Station 4 recruiting - water types wanted",
+  "posts": [
+    {
+      "id": "1",
+      "author": "cinderwatch",
+      "date": "2004-03-02T07:14:09",
+      "text": "Bridgetown Station 4 is short three on the night rota. Water types preferred, Ground types welcome for the brush fires out past Archway.\n\nYou get a bunk, two meals and the worst coffee in the district. Training is Tuesdays. Show up sober.",
+      "agree": 14,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "riptide_rookie",
+      "date": "2004-03-04T21:40:52",
+      "text": "Is Hydro Pump required or is Water Gun enough to start? Asking for me.",
+      "agree": 3,
+      "disagree": 0
+    },
+    {
+      "id": "3",
+      "author": "cinderwatch",
+      "date": "2004-03-05T06:02:31",
+      "text": "Water Gun is fine. Hydro Pump is how rookies empty themselves in ten seconds and then stand there useless.\n\nControl first, power later.",
+      "agree": 22,
+      "disagree": 1,
+      "replyTo": "2"
+    },
+    {
+      "id": "4",
+      "author": "riptide_rookie",
+      "date": "2004-03-20T04:55:18",
+      "text": "Did my first night shift. Nobody told me the alarm bell is a Loudred.\n\n10/10 would be scared again.",
+      "agree": 17,
+      "disagree": 0
+    },
+    {
+      "id": "5",
+      "author": "cinderwatch",
+      "date": "2021-12-29T05:50:13",
+      "corrupted": "partial",
+      "text": "ALL CREWS ▒▒▒▒▒▒▒▒▒ water types to the ▒▒▒▒▒▒▒ the river is running ▒▒▒▒▒ uphill\n\n▒▒▒▒▒▒▒▒▒ station 4 is ▒▒▒▒▒ still up",
+      "agree": 0,
+      "disagree": 0
+    }
+  ]
+}

@@ -79,15 +79,38 @@ td.thead {
     margin-top: 2px;
 }
 
+.header-table {
+    background: linear-gradient(var(--tcat-top), var(--tcat-bottom));
+}
+
+.header-table td.logo-cell,
 .header-table td.welcome-cell {
-    background: var(--alt1);
-    width: 210px;
+    background: transparent;
+}
+
+.header-table td.welcome-cell {
+    width: 260px;
     vertical-align: middle;
     text-align: right;
+    color: var(--tcat-text);
+    padding-right: 14px;
+}
+
+.header-table td.welcome-cell a {
+    color: #b9c2ff;
+}
+
+.header-table td.welcome-cell a:hover {
+    color: #ffffff;
 }
 
 .welcome {
-    font-size: 11px;
+    font-size: 15px;
+}
+
+.welcome-cell .smallfont {
+    font-size: 13px;
+    margin-top: 2px;
 }
 
 .navbar td.navbar-cell {

@@ -1,0 +1,58 @@
+{
+  "id": "security-guild/reserve-call-up",
+  "board": "security-guild",
+  "title": "Reserve call-up: northern line",
+  "posts": [
+    {
+      "id": "1",
+      "author": "sgt_ironhide",
+      "date": "2008-01-12T06:00:00",
+      "text": "You have all heard about the convoy. By order of the joint council, reserve members of the Security Guild report to the Bridgetown depot within ten days.\n\nBring your papers. Bring your boots. Do not bring your opinions about the extraction treaty, I have heard all of them.",
+      "agree": 18,
+      "disagree": 9
+    },
+    {
+      "id": "2",
+      "author": "constable_vey",
+      "date": "2008-01-12T08:31:27",
+      "text": "City police units staying in the city?",
+      "agree": 2,
+      "disagree": 0
+    },
+    {
+      "id": "3",
+      "author": "sgt_ironhide",
+      "date": "2008-01-12T09:02:50",
+      "text": "City police stay. Someone has to keep the markets honest while we're gone.",
+      "agree": 15,
+      "disagree": 1,
+      "replyTo": "2"
+    },
+    {
+      "id": "4",
+      "author": "copperscale",
+      "date": "2008-01-12T09:15:03",
+      "text": "The markets are always honest.",
+      "agree": 1,
+      "disagree": 27
+    },
+    {
+      "id": "5",
+      "author": "constable_vey",
+      "date": "2008-01-12T09:16:41",
+      "text": "Copperscale, I have your file open right now.",
+      "agree": 44,
+      "disagree": 0,
+      "replyTo": "4"
+    },
+    {
+      "id": "6",
+      "author": "sgt_ironhide",
+      "date": "2021-12-29T10:05:44",
+      "corrupted": "partial",
+      "text": "Reserve members ▒▒▒▒▒▒ Last Haven ▒▒▒▒▒▒▒▒▒ this is not a ▒▒▒▒▒\n\nBring your ▒▒▒▒▒. Leave ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒ everything else",
+      "agree": 0,
+      "disagree": 0
+    }
+  ]
+}

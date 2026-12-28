@@ -1,0 +1,42 @@
+{
+  "id": "merchant-guild/berry-blight",
+  "board": "merchant-guild",
+  "title": "Keshari berry blight - prices this summer",
+  "posts": [
+    {
+      "id": "1",
+      "author": "bridgetown_bargains",
+      "date": "2014-06-30T09:00:00",
+      "text": "Keshari growers lost half the Oran crop to blight. Prices are going to be bad all summer. I'm sorry in advance.\n\nOran 9 a dozen. Sitrus, don't ask. Pecha's fine, Pecha is always fine.",
+      "agree": 20,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "mossbloom",
+      "date": "2014-06-30T12:40:22",
+      "text": "Keshari grower here. It's a black spot on the leaves that spreads overnight. We burned the worst rows. Next year will be better, the soil's still good",
+      "agree": 33,
+      "disagree": 0,
+      "replyTo": "1"
+    },
+    {
+      "id": "3",
+      "author": "copperscale",
+      "date": "2014-06-30T13:00:00",
+      "text": "The guild will buy next year's Keshari crop in advance at last year's price, for registered growers. It is not charity. It is a very good bet.",
+      "agree": 37,
+      "disagree": 4,
+      "replyTo": "2"
+    },
+    {
+      "id": "4",
+      "author": "mossbloom",
+      "date": "2014-06-30T13:30:51",
+      "text": "thats the nicest thing copperscale has ever said and he says it isnt nice",
+      "agree": 52,
+      "disagree": 0,
+      "replyTo": "3"
+    }
+  ]
+}

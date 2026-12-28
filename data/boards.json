@@ -1,5 +1,68 @@
 [
-  { "slug": "news", "title": "News", "description": "Announcements from the forum team.", "category": "Main" },
-  { "slug": "general", "title": "General", "description": "Talk about anything.", "category": "Community" },
-  { "slug": "blogs", "title": "Blogs", "description": "Members' own posts and stories.", "category": "Community" }
+  {
+    "slug": "news",
+    "title": "News",
+    "description": "Announcements from the forum team.",
+    "category": "Main"
+  },
+  {
+    "slug": "general",
+    "title": "General",
+    "category": "Community"
+  },
+  {
+    "slug": "blogs",
+    "title": "Blogs",
+    "description": "Members' own posts and stories.",
+    "category": "Community"
+  },
+  {
+    "slug": "rescue-guild",
+    "title": "Firefighters & Rescue Guild",
+    "description": "Fire crews, flood teams and rescuers. Callouts, training and equipment.",
+    "category": "Guild Halls",
+    "archived": true
+  },
+  {
+    "slug": "explorers-guild",
+    "title": "Explorers' Guild",
+    "description": "Expeditions, route reports and maps from the wild.",
+    "category": "Guild Halls",
+    "archived": true
+  },
+  {
+    "slug": "security-guild",
+    "title": "Security Guild",
+    "description": "Military and police. Patrols, postings and call-ups.",
+    "category": "Guild Halls",
+    "archived": true
+  },
+  {
+    "slug": "merchant-guild",
+    "title": "Merchants' Guild",
+    "description": "Trade routes, prices and caravans.",
+    "category": "Guild Halls",
+    "archived": true
+  },
+  {
+    "slug": "healers-guild",
+    "title": "Medics & Healers Guild",
+    "description": "Clinics, remedies and field medicine.",
+    "category": "Guild Halls",
+    "archived": true
+  },
+  {
+    "slug": "scholars-guild",
+    "title": "Scholars' Guild",
+    "description": "Research, archives and the old scripts.",
+    "category": "Guild Halls",
+    "archived": true
+  },
+  {
+    "slug": "builders-guild",
+    "title": "Builders' Guild",
+    "description": "Stonework, bridges and engineering.",
+    "category": "Guild Halls",
+    "archived": true
+  }
 ]

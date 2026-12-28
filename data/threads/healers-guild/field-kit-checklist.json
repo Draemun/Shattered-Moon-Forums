@@ -1,0 +1,41 @@
+{
+  "id": "healers-guild/field-kit-checklist",
+  "board": "healers-guild",
+  "title": "Field kit checklist (read before your first posting)",
+  "posts": [
+    {
+      "id": "1",
+      "author": "mendinghands",
+      "date": "2003-10-05T09:00:00",
+      "text": "- Oran berries, fresh, not the dried ones from the bottom of the crate\n- Bandage rolls, at least six\n- A clean cloth for every patient, not one cloth for everyone\n- Pecha for poison, Rawst for burns, Cheri for paralysis\n- Your own water. Do not drink the patient's.\n\nHeal Pulse is not a replacement for any of the above. You will run out of energy before you run out of patients.",
+      "agree": 57,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "fieldmedic_aster",
+      "date": "2003-10-06T18:22:31",
+      "text": "Adding: a pencil. Write down what you gave and when. The next medic will thank you.",
+      "agree": 34,
+      "disagree": 0
+    },
+    {
+      "id": "3",
+      "author": "mendinghands",
+      "date": "2003-10-06T19:00:12",
+      "text": "Added Aster's pencil. Pinned.",
+      "agree": 12,
+      "disagree": 0,
+      "replyTo": "2"
+    },
+    {
+      "id": "4",
+      "author": "mendinghands",
+      "date": "2021-12-29T06:25:00",
+      "corrupted": "partial",
+      "text": "- Oran berries ▒▒▒▒▒\n- Bandage ▒▒▒▒▒\n- ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒\n- Your own water. Do not ▒▒▒▒▒▒▒▒▒▒\n\n▒▒▒▒▒▒▒ will run out of ▒▒▒▒▒▒ before ▒▒▒▒▒▒▒▒ patients",
+      "agree": 0,
+      "disagree": 0
+    }
+  ]
+}

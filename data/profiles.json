@@ -9,8 +9,13 @@
     "bio": "NAME: Admin\n\nABOUT ME: I run this place. Sample profile, replace or delete it.",
     "joined": "2001-02-03",
     "posts": 58,
-    "rep": { "positive": 120, "negative": 3 },
-    "friends": ["newmember"]
+    "rep": {
+      "positive": 120,
+      "negative": 3
+    },
+    "friends": [
+      "newmember"
+    ]
   },
   {
     "id": "newmember",
@@ -21,7 +26,558 @@
     "bio": "Just joined. Sample profile, replace or delete it.",
     "joined": "2001-05-12",
     "posts": 2,
-    "rep": { "positive": 1, "negative": 0 },
-    "friends": ["admin"]
+    "rep": {
+      "positive": 1,
+      "negative": 0
+    },
+    "friends": [
+      "admin"
+    ]
+  },
+  {
+    "id": "cinderwatch",
+    "character": "",
+    "username": "cinderwatch",
+    "rank": "Station Chief",
+    "icon": "",
+    "bio": "Chief of Station 4, Bridgetown. Twenty years on the hose. If you can read this, you are not at your post.",
+    "joined": "2001-02-11",
+    "posts": 412,
+    "rep": {
+      "positive": 380,
+      "negative": 12
+    },
+    "friends": [
+      "riptide_rookie",
+      "mendinghands",
+      "stonemason_garr"
+    ]
+  },
+  {
+    "id": "riptide_rookie",
+    "character": "",
+    "username": "riptide_rookie",
+    "rank": "Firefighter",
+    "icon": "",
+    "bio": "Station 4. Joined as a rookie, stayed for the coffee. Water type.",
+    "joined": "2004-03-04",
+    "posts": 37,
+    "rep": {
+      "positive": 41,
+      "negative": 3
+    },
+    "friends": [
+      "cinderwatch",
+      "fieldmedic_aster"
+    ]
+  },
+  {
+    "id": "wanderfoot",
+    "character": "",
+    "username": "wanderfoot",
+    "rank": "Pathfinder",
+    "icon": "",
+    "bio": "Sky mapper. Virevale born, nowhere raised. If it has a ridge, I have flown over it.",
+    "joined": "2000-08-20",
+    "posts": 655,
+    "rep": {
+      "positive": 512,
+      "negative": 40
+    },
+    "friends": [
+      "mapmaker_rook",
+      "copperscale"
+    ]
+  },
+  {
+    "id": "mapmaker_rook",
+    "character": "",
+    "username": "mapmaker_rook",
+    "rank": "Cartographer",
+    "icon": "",
+    "bio": "I draw the maps you get lost with. Corrections welcome, in writing.",
+    "joined": "2001-05-02",
+    "posts": 298,
+    "rep": {
+      "positive": 260,
+      "negative": 9
+    },
+    "friends": [
+      "wanderfoot",
+      "inkblot"
+    ]
+  },
+  {
+    "id": "sgt_ironhide",
+    "character": "",
+    "username": "sgt_ironhide",
+    "rank": "Sergeant",
+    "icon": "",
+    "bio": "Security Guild, northern line. Four arms, no patience.",
+    "joined": "2000-11-30",
+    "posts": 503,
+    "rep": {
+      "positive": 610,
+      "negative": 55
+    },
+    "friends": [
+      "constable_vey",
+      "stonemason_garr"
+    ]
+  },
+  {
+    "id": "constable_vey",
+    "character": "",
+    "username": "constable_vey",
+    "rank": "Constable",
+    "icon": "",
+    "bio": "City police, Bridgetown market district. Yes, I have your file.",
+    "joined": "2002-01-17",
+    "posts": 221,
+    "rep": {
+      "positive": 240,
+      "negative": 18
+    },
+    "friends": [
+      "sgt_ironhide",
+      "mendinghands"
+    ]
+  },
+  {
+    "id": "copperscale",
+    "character": "",
+    "username": "copperscale",
+    "rank": "Guild Factor",
+    "icon": "",
+    "bio": "Factor of the Merchants' Guild. Fair prices for registered members. Everyone else pays what the market bears.",
+    "joined": "1999-04-04",
+    "posts": 880,
+    "rep": {
+      "positive": 402,
+      "negative": 233
+    },
+    "friends": [
+      "wanderfoot"
+    ]
+  },
+  {
+    "id": "bridgetown_bargains",
+    "character": "",
+    "username": "bridgetown_bargains",
+    "rank": "Trader",
+    "icon": "",
+    "bio": "Stall 12, Bridgetown market. Berries, rope, lamp oil, gossip.",
+    "joined": "2003-09-09",
+    "posts": 144,
+    "rep": {
+      "positive": 120,
+      "negative": 30
+    },
+    "friends": [
+      "riptide_rookie"
+    ]
+  },
+  {
+    "id": "mendinghands",
+    "character": "",
+    "username": "mendinghands",
+    "rank": "Head Nurse",
+    "icon": "",
+    "bio": "Head nurse at the Archway Street clinic. Wash your hands.",
+    "joined": "2000-03-15",
+    "posts": 590,
+    "rep": {
+      "positive": 720,
+      "negative": 4
+    },
+    "friends": [
+      "fieldmedic_aster",
+      "cinderwatch",
+      "sgt_ironhide"
+    ]
+  },
+  {
+    "id": "fieldmedic_aster",
+    "character": "",
+    "username": "fieldmedic_aster",
+    "rank": "Field Medic",
+    "icon": "",
+    "bio": "Field medic. I have patched up worse than you.",
+    "joined": "2002-06-22",
+    "posts": 176,
+    "rep": {
+      "positive": 198,
+      "negative": 6
+    },
+    "friends": [
+      "mendinghands",
+      "riptide_rookie"
+    ]
+  },
+  {
+    "id": "archivist_quill",
+    "character": "",
+    "username": "archivist_quill",
+    "rank": "Senior Archivist",
+    "icon": "",
+    "bio": "Senior Archivist, Scholars' Guild library. Rubbings first, theories later.",
+    "joined": "1999-12-01",
+    "posts": 731,
+    "rep": {
+      "positive": 455,
+      "negative": 61
+    },
+    "friends": [
+      "inkblot"
+    ]
+  },
+  {
+    "id": "inkblot",
+    "character": "",
+    "username": "inkblot",
+    "rank": "Archivist",
+    "icon": "",
+    "bio": "Started as an apprentice at the library. Still copying things. Sometimes I copy them right.",
+    "joined": "2004-02-14",
+    "posts": 89,
+    "rep": {
+      "positive": 77,
+      "negative": 21
+    },
+    "friends": [
+      "archivist_quill",
+      "mapmaker_rook"
+    ]
+  },
+  {
+    "id": "stonemason_garr",
+    "character": "",
+    "username": "stonemason_garr",
+    "rank": "Master Mason",
+    "icon": "",
+    "bio": "Master mason. I built half of Bridgetown and I will tell you about it.",
+    "joined": "1999-07-19",
+    "posts": 467,
+    "rep": {
+      "positive": 501,
+      "negative": 14
+    },
+    "friends": [
+      "beamsandbolts",
+      "cinderwatch"
+    ]
+  },
+  {
+    "id": "beamsandbolts",
+    "character": "",
+    "username": "beamsandbolts",
+    "rank": "Journeyman",
+    "icon": "",
+    "bio": "Journeyman, Builders' Guild. Scaffolds, beams and saying no to bad contractors.",
+    "joined": "2003-04-03",
+    "posts": 203,
+    "rep": {
+      "positive": 230,
+      "negative": 11
+    },
+    "friends": [
+      "stonemason_garr"
+    ]
+  },
+  {
+    "id": "prof_tallow",
+    "character": "",
+    "username": "prof_tallow",
+    "rank": "Lecturer",
+    "icon": "",
+    "bio": "Lecturer in Harmony Age texts. I read what is written, not what is wished.",
+    "joined": "2001-09-03",
+    "posts": 980,
+    "rep": {
+      "positive": 410,
+      "negative": 205
+    },
+    "friends": [
+      "archivist_quill"
+    ]
+  },
+  {
+    "id": "brother_halden",
+    "character": "",
+    "username": "brother_halden",
+    "rank": "Member",
+    "icon": "",
+    "bio": "Rings of Light, Keshari. The light is patient.",
+    "joined": "2004-11-01",
+    "posts": 41,
+    "rep": {
+      "positive": 12,
+      "negative": 58
+    },
+    "friends": []
+  },
+  {
+    "id": "northcamp_ula",
+    "character": "",
+    "username": "northcamp_ula",
+    "rank": "Member",
+    "icon": "",
+    "bio": "From up north. Living by the Archway for now. For now has been a while.",
+    "joined": "2013-05-20",
+    "posts": 58,
+    "rep": {
+      "positive": 70,
+      "negative": 9
+    },
+    "friends": [
+      "mendinghands"
+    ]
+  },
+  {
+    "id": "velto_fan_club",
+    "character": "",
+    "username": "velto_fan_club",
+    "rank": "Member",
+    "icon": "",
+    "bio": "SERIE A OR NOTHING. chariot division supremacy. velto will win it all",
+    "joined": "2018-03-11",
+    "posts": 1660,
+    "rep": {
+      "positive": 300,
+      "negative": 290
+    },
+    "friends": [
+      "shadowpaw99"
+    ]
+  },
+  {
+    "id": "lakeside_lou",
+    "character": "",
+    "username": "lakeside_lou",
+    "rank": "Guide",
+    "icon": "",
+    "bio": "Guide at the Lake of Memories. I will get you there and back. Mostly.",
+    "joined": "2003-05-11",
+    "posts": 344,
+    "rep": {
+      "positive": 290,
+      "negative": 7
+    },
+    "friends": [
+      "wanderfoot",
+      "mapmaker_rook"
+    ]
+  },
+  {
+    "id": "harbourmaster_odo",
+    "character": "",
+    "username": "harbourmaster_odo",
+    "rank": "Harbourmaster",
+    "icon": "",
+    "bio": "Harbourmaster, Bridgetown docks. If it floats, I have a form for it.",
+    "joined": "2002-09-19",
+    "posts": 610,
+    "rep": {
+      "positive": 380,
+      "negative": 41
+    },
+    "friends": [
+      "copperscale",
+      "bridgetown_bargains"
+    ]
+  },
+  {
+    "id": "nurse_pim",
+    "character": "",
+    "username": "nurse_pim",
+    "rank": "Nurse",
+    "icon": "",
+    "bio": "Archway Street clinic. Started as a trainee, never left. Bring snacks.",
+    "joined": "2005-08-30",
+    "posts": 260,
+    "rep": {
+      "positive": 330,
+      "negative": 2
+    },
+    "friends": [
+      "mendinghands",
+      "fieldmedic_aster"
+    ]
+  },
+  {
+    "id": "quarry_bess",
+    "character": "",
+    "username": "quarry_bess",
+    "rank": "Quarry Master",
+    "icon": "",
+    "bio": "Quarry master. Rock type. I am the material and the contractor.",
+    "joined": "2003-02-07",
+    "posts": 402,
+    "rep": {
+      "positive": 377,
+      "negative": 19
+    },
+    "friends": [
+      "stonemason_garr",
+      "beamsandbolts"
+    ]
+  },
+  {
+    "id": "cadet_rowan",
+    "character": "",
+    "username": "cadet_rowan",
+    "rank": "Constable",
+    "icon": "",
+    "bio": "Joined as a cadet, still the one who gets sent for coffee.",
+    "joined": "2006-01-15",
+    "posts": 188,
+    "rep": {
+      "positive": 205,
+      "negative": 10
+    },
+    "friends": [
+      "constable_vey",
+      "sgt_ironhide"
+    ]
+  },
+  {
+    "id": "emberline",
+    "character": "",
+    "username": "emberline",
+    "rank": "Firefighter",
+    "icon": "",
+    "bio": "Fire type on a fire crew. Yes, people ask. I know how fire thinks.",
+    "joined": "2013-03-14",
+    "posts": 120,
+    "rep": {
+      "positive": 160,
+      "negative": 5
+    },
+    "friends": [
+      "cinderwatch",
+      "riptide_rookie"
+    ]
+  },
+  {
+    "id": "mossbloom",
+    "character": "",
+    "username": "mossbloom",
+    "rank": "Member",
+    "icon": "",
+    "bio": "keshari. two kids, one garden, zero free time",
+    "joined": "2013-06-18",
+    "posts": 64,
+    "rep": {
+      "positive": 88,
+      "negative": 1
+    },
+    "friends": [
+      "fernleaf",
+      "keshari_kev"
+    ]
+  },
+  {
+    "id": "keshari_kev",
+    "character": "",
+    "username": "keshari_kev",
+    "rank": "Member",
+    "icon": "",
+    "bio": "Keshari born and raised. If it happened in town I probably heard about it first.",
+    "joined": "2006-07-02",
+    "posts": 1203,
+    "rep": {
+      "positive": 640,
+      "negative": 71
+    },
+    "friends": [
+      "mossbloom",
+      "oldmanroot"
+    ]
+  },
+  {
+    "id": "fernleaf",
+    "character": "",
+    "username": "fernleaf",
+    "rank": "Member",
+    "icon": "",
+    "bio": "Canopy district. Tea, books, my sister's terrible jokes.",
+    "joined": "2014-01-09",
+    "posts": 211,
+    "rep": {
+      "positive": 190,
+      "negative": 8
+    },
+    "friends": [
+      "mossbloom"
+    ]
+  },
+  {
+    "id": "tailwind_tal",
+    "character": "",
+    "username": "tailwind_tal",
+    "rank": "Member",
+    "icon": "",
+    "bio": "Volunteer flier, northern passes. Been in the air since before the war.",
+    "joined": "2013-04-27",
+    "posts": 387,
+    "rep": {
+      "positive": 302,
+      "negative": 12
+    },
+    "friends": [
+      "keshari_kev"
+    ]
+  },
+  {
+    "id": "shadowpaw99",
+    "character": "",
+    "username": "shadowpaw99",
+    "rank": "Member",
+    "icon": "",
+    "bio": "veldenroot. nightshift gang. dont @ me before noon",
+    "joined": "2019-10-31",
+    "posts": 402,
+    "rep": {
+      "positive": 95,
+      "negative": 140
+    },
+    "friends": [
+      "tailwind_tal"
+    ]
+  },
+  {
+    "id": "oldmanroot",
+    "character": "",
+    "username": "oldmanroot",
+    "rank": "Member",
+    "icon": "",
+    "bio": "Been on this board longer than most of you have been hatched. Get off my lawn. It is a very big lawn.",
+    "joined": "2002-05-15",
+    "posts": 2290,
+    "rep": {
+      "positive": 1100,
+      "negative": 310
+    },
+    "friends": [
+      "keshari_kev"
+    ]
+  },
+  {
+    "id": "boardmod_ren",
+    "character": "",
+    "username": "boardmod_ren",
+    "rank": "Moderator",
+    "icon": "",
+    "bio": "General board moderator. Be decent to each other.",
+    "joined": "2003-08-08",
+    "posts": 1540,
+    "rep": {
+      "positive": 980,
+      "negative": 40
+    },
+    "friends": [
+      "keshari_kev",
+      "oldmanroot"
+    ]
   }
 ]

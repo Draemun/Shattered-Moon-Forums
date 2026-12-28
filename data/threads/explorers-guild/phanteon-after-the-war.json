@@ -1,0 +1,41 @@
+{
+  "id": "explorers-guild/phanteon-after-the-war",
+  "board": "explorers-guild",
+  "title": "Trip report: Phanteon after the war",
+  "posts": [
+    {
+      "id": "1",
+      "author": "wanderfoot",
+      "date": "2014-09-20T18:40:00",
+      "text": "Took Inkblot out to Phanteon. First time since before the war for both of us.\n\nThe stones are all still standing. Nobody fought there. Nobody even camped there, there's no fire rings, nothing. Both armies went around it.",
+      "agree": 30,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "inkblot",
+      "date": "2014-09-20T20:12:37",
+      "text": "we got stones 23 to 30. every single one starts the same way as the others\n\nim not allowed to say what the same way is because theories later",
+      "agree": 35,
+      "disagree": 0
+    },
+    {
+      "id": "3",
+      "author": "archivist_quill",
+      "date": "2014-09-21T08:00:00",
+      "text": "You may say it in the transcription thread, Inkblot. Rubbings first.",
+      "agree": 18,
+      "disagree": 0,
+      "replyTo": "2"
+    },
+    {
+      "id": "4",
+      "author": "mapmaker_rook",
+      "date": "2014-09-21T09:45:20",
+      "text": "Both armies went around it. Put that on the map.",
+      "agree": 22,
+      "disagree": 0,
+      "replyTo": "1"
+    }
+  ]
+}

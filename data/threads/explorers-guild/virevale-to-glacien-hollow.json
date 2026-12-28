@@ -1,0 +1,40 @@
+{
+  "id": "explorers-guild/virevale-to-glacien-hollow",
+  "board": "explorers-guild",
+  "title": "Route report: Virevale to Glacien Hollow",
+  "posts": [
+    {
+      "id": "1",
+      "author": "wanderfoot",
+      "date": "2005-06-09T16:20:41",
+      "text": "Flew it twice this week. The old pass is clear of snow up to the second marker.\n\nAfter that, walk, don't fly. The crosswinds above the hollow will throw anything lighter than a Dragonite into the cliff.\n\nWater at the shepherd hut is clean. Hut roof is not.",
+      "agree": 26,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "mapmaker_rook",
+      "date": "2005-06-10T09:03:15",
+      "text": "Updated the guild copy. Marker 2 to 3 is now drawn as foot only.\n\nAnyone who has the old 2001 sheet, throw it out. The river moved.",
+      "agree": 11,
+      "disagree": 0
+    },
+    {
+      "id": "3",
+      "author": "wanderfoot",
+      "date": "2005-06-10T11:47:02",
+      "text": "Rivers don't move, Rook.",
+      "agree": 4,
+      "disagree": 2,
+      "replyTo": "2"
+    },
+    {
+      "id": "4",
+      "author": "mapmaker_rook",
+      "date": "2005-06-10T12:15:39",
+      "text": "This one did. Go look.",
+      "agree": 9,
+      "disagree": 0
+    }
+  ]
+}

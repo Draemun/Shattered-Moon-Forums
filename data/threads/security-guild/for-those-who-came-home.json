@@ -1,0 +1,31 @@
+{
+  "id": "security-guild/for-those-who-came-home",
+  "board": "security-guild",
+  "title": "For those who came home",
+  "posts": [
+    {
+      "id": "1",
+      "author": "sgt_ironhide",
+      "date": "2013-02-03T21:00:00",
+      "text": "The lines are back up, so this board is too. The treaty is signed. Most of you are back.\n\nIf you're not sleeping, you're not the only one. The clinic on Archway Street does not ask questions and does not keep names. Use it. That's an order.",
+      "agree": 96,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "mendinghands",
+      "date": "2013-02-03T21:26:18",
+      "text": "Confirmed. Door's open, kettle's on.",
+      "agree": 61,
+      "disagree": 0
+    },
+    {
+      "id": "3",
+      "author": "constable_vey",
+      "date": "2013-02-05T02:44:09",
+      "text": "Three of my patrol are not on this board anymore. Remembering them here.",
+      "agree": 83,
+      "disagree": 0
+    }
+  ]
+}

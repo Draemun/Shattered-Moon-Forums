@@ -1,0 +1,50 @@
+{
+  "id": "explorers-guild/lake-of-memories",
+  "board": "explorers-guild",
+  "title": "Lake of Memories - does anyone else lose time there?",
+  "posts": [
+    {
+      "id": "1",
+      "author": "lakeside_lou",
+      "date": "2004-08-14T19:00:00",
+      "text": "I guide groups to the Lake of Memories most weekends. Lovely spot. One thing I have to ask the board about.\n\nAbout one group in ten comes back up the path not remembering the walk down. Not the lake, they remember the lake. The walk. Twenty minutes, gone.\n\nAnyone else?",
+      "agree": 22,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "wanderfoot",
+      "date": "2004-08-14T21:40:16",
+      "text": "Every time I fly over it I land feeling like I've just woken up. Always thought it was the light on the water.",
+      "agree": 15,
+      "disagree": 0,
+      "replyTo": "1"
+    },
+    {
+      "id": "3",
+      "author": "inkblot",
+      "date": "2004-08-15T10:05:51",
+      "text": "the oldest route book we have calls it a lake that keeps things. no idea what that means",
+      "agree": 19,
+      "disagree": 0
+    },
+    {
+      "id": "4",
+      "author": "prof_tallow",
+      "date": "2004-08-15T11:20:00",
+      "text": "It means people drank there and forgot their troubles. Harmony Age poets were very fond of water that does things.",
+      "agree": 7,
+      "disagree": 6,
+      "replyTo": "3"
+    },
+    {
+      "id": "5",
+      "author": "lakeside_lou",
+      "date": "2004-08-15T12:00:42",
+      "text": "I don't drink it. I still lose the walk sometimes.",
+      "agree": 24,
+      "disagree": 0,
+      "replyTo": "4"
+    }
+  ]
+}

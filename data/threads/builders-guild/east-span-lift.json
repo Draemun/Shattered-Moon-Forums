@@ -1,0 +1,40 @@
+{
+  "id": "builders-guild/east-span-lift",
+  "board": "builders-guild",
+  "title": "Bridgetown east span - volunteers for the weekend lift",
+  "posts": [
+    {
+      "id": "1",
+      "author": "stonemason_garr",
+      "date": "2005-09-08T17:00:00",
+      "text": "We are lifting the last arch stone Saturday at dawn. I need every Fighting type who can lift and every Rock type who can stand still and be a wall.\n\nFood is provided. Glory is provided. Overtime is not.",
+      "agree": 30,
+      "disagree": 1
+    },
+    {
+      "id": "2",
+      "author": "beamsandbolts",
+      "date": "2005-09-08T18:21:36",
+      "text": "I'll bring the Machoke twins.",
+      "agree": 11,
+      "disagree": 0
+    },
+    {
+      "id": "3",
+      "author": "sgt_ironhide",
+      "date": "2005-09-09T07:15:58",
+      "text": "Security will close the road from dawn. Do not drop it.",
+      "agree": 16,
+      "disagree": 0,
+      "replyTo": "1"
+    },
+    {
+      "id": "4",
+      "author": "stonemason_garr",
+      "date": "2005-09-11T20:30:00",
+      "text": "Arch is set. Nobody dropped it.\n\nDrinks are on the guild at the Copper Kettle tonight.",
+      "agree": 47,
+      "disagree": 0
+    }
+  ]
+}

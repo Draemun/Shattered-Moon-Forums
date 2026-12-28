@@ -1,0 +1,40 @@
+{
+  "id": "healers-guild/new-trainees",
+  "board": "healers-guild",
+  "title": "New trainees - read this first",
+  "posts": [
+    {
+      "id": "1",
+      "author": "mendinghands",
+      "date": "2005-09-01T08:00:00",
+      "text": "Welcome to the clinic. Three rules.\n\n1. Wash your hands.\n2. If you don't know, ask. Nobody here will laugh. I will laugh if you don't ask.\n3. You are not the last line. Neither am I. Nobody is. Call for help early.",
+      "agree": 51,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "nurse_pim",
+      "date": "2005-09-01T09:15:30",
+      "text": "Hi! New trainee. Chansey, so I'm told I'm a natural. I'm also told that's not a qualification. Looking forward to it!",
+      "agree": 30,
+      "disagree": 0
+    },
+    {
+      "id": "3",
+      "author": "fieldmedic_aster",
+      "date": "2005-09-01T10:00:12",
+      "text": "It isn't. Welcome. Bring snacks, the night shift runs on them.",
+      "agree": 22,
+      "disagree": 0,
+      "replyTo": "2"
+    },
+    {
+      "id": "4",
+      "author": "nurse_pim",
+      "date": "2005-09-04T23:58:00",
+      "text": "First night shift done. I brought snacks. Aster ate all of them.",
+      "agree": 41,
+      "disagree": 0
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "general/year-one",
+  "board": "general",
+  "title": "year one - where were you when the sea went",
+  "posts": [
+    {
+      "id": "1",
+      "author": "keshari_kev",
+      "date": "2026-11-05T19:00:00",
+      "text": "now the boards back i want this written down somewhere\n\nfor anyone who wasnt here or was too young: miralen had seven continents. calden, ostrel, merrowe, varnmark, sundmark, kaelith, ennor. ships between all of them\n\nin year one they all came together into one. where were you",
+      "agree": 77,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "tailwind_tal",
+      "date": "2026-11-05T19:30:40",
+      "text": "flying the strait in march. you could watch it close. slow, like a door. by summer you could walk from bridgetown to ostrel without getting your feet wet\n\nthe sea didnt drain. it just wasnt between things anymore",
+      "agree": 64,
+      "disagree": 0,
+      "replyTo": "1"
+    },
+    {
+      "id": "3",
+      "author": "harbourmaster_odo",
+      "date": "2026-11-05T20:10:18",
+      "text": "At the harbour. Bridgetown docks face a cliff now. The Old Shell is sitting in a field two miles inland, upright, perfectly fine. Bel stayed with it for most of the year.",
+      "agree": 59,
+      "disagree": 0,
+      "replyTo": "1"
+    },
+    {
+      "id": "4",
+      "author": "oldmanroot",
+      "date": "2026-11-05T20:40:02",
+      "text": "the ground shook for months. not like earthquakes. like being pushed. you could feel which way\n\nseven continents in every schoolbook i ever read. five years of one and i still say calden by accident",
+      "agree": 55,
+      "disagree": 0
+    },
+    {
+      "id": "5",
+      "author": "fernleaf",
+      "date": "2026-11-05T21:05:29",
+      "text": "the guild calls it the shattered territories. it doesnt feel like a name. it feels like a description",
+      "agree": 70,
+      "disagree": 0,
+      "replyTo": "4"
+    },
+    {
+      "id": "6",
+      "author": "northcamp_ula",
+      "date": "2026-11-06T08:30:00",
+      "text": "People from Ostrel walked into Last Haven in the autumn of year one. They had walked across what used to be the sea floor. Some of them had been walking for months.\n\nWe know how to take in people who walked. We were those people once.",
+      "agree": 81,
+      "disagree": 0
+    },
+    {
+      "id": "7",
+      "author": "shadowpaw99",
+      "date": "2026-11-06T13:12:50",
+      "text": "theres kaelith sand in veldenroot now. right up against the forest. a desert next to a forest. you get used to it but you never get used to it",
+      "agree": 40,
+      "disagree": 0
+    },
+    {
+      "id": "8",
+      "author": "velto_fan_club",
+      "date": "2026-11-06T22:00:00",
+      "text": "the apex rush is back this season. first one since. theyre talking about a path race across the whole thing one day, calden to where ennor used to be. i want to be there",
+      "agree": 48,
+      "disagree": 0
+    },
+    {
+      "id": "9",
+      "author": "mapmaker_rook",
+      "date": "2026-11-20T09:00:00",
+      "text": "I've drawn the new map four times since year one. It has changed three times. I'll keep drawing it.\n\nNobody from Ennor has ever come to Last Haven. I'd like that on the record too.",
+      "agree": 66,
+      "disagree": 0
+    },
+    {
+      "id": "10",
+      "author": "boardmod_ren",
+      "date": "2026-11-20T10:00:00",
+      "text": "Keeping this one for the archive. Thank you, all of you.",
+      "agree": 50,
+      "disagree": 0
+    }
+  ]
+}

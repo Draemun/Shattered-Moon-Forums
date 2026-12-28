@@ -68,7 +68,7 @@ docs/                    This file
 | `#profile/<id>` | A profile |
 | `#page/<name>` | `content/<name>.md` |
 
-Slugs and ids are lowercase letters, numbers and dashes only. Anything else shows "not found".
+Slugs and ids are lowercase letters, numbers and dashes only, and profile ids can also use `_`. Anything else shows "not found".
 
 ## The data files
 
@@ -95,6 +95,8 @@ err. keeps these in step. When editing by hand, keep them in step too: a new thr
 ```
 
 Boards with the same `category` share a table on the home page, in the order they appear here. Without one, a board goes under "Forums".
+
+`"archived": true` marks a dead board: a dashed folder and **[Archived]** on the home page, a note on the board, and "This thread is closed" under each of its threads. The Guild Halls boards use it.
 
 ### profiles.json
 
@@ -164,6 +166,9 @@ One summary per thread:
 
 - **Dates** are written `YYYY-MM-DDTHH:MM:SS` and shown as `YYYY/MM/DD at HH:MM:SS`, exactly as written, with no time zone change. In-world dates like 2001 work.
 - **`author`** is a profile id. A missing profile shows the id as the name, with an empty icon and no link.
+- **`closed`** (on the thread, `"closed": true`) shows "This thread is closed" under it, for one thread on a live board.
+- **`corrupted`** (on a post) damages it. `"partial"` shows the text as plain monospace under "This post was damaged", with no markdown; write the broken bits into the text yourself with ▒. `"unreadable"` hides the text and shows a "Try to open" button that only ever gives read errors. A damaged post can leave out `date`, which shows as ????/??/??, and its `author` can be an id with no profile.
+- **`corrupted`** (on a thread index entry, `"corrupted": true`) lists the thread with a monospace title, and opening it shows "Thread could not be opened". It needs no thread file.
 - **`replyTo`** shows a quote box, "originally posted by name", with the start of that post. Clicking it jumps to the original.
 
 ## Text and safety
@@ -187,3 +192,14 @@ One summary per thread:
 ## Caching after changes
 
 Phones keep old copies of CSS and JS. `index.html` loads each with a version number (`styles/home.css?v=5`). **Raise the number whenever you change that file.** Data files are always loaded fresh.
+
+## What err. writes
+
+err. (the Discord bot) changes this repo through GitHub, one commit at a time. Its commits end with `(via err., by name)`, or `(via err., by the forum mirror)` for threads copied from Discord.
+
+- **New threads** come from the Discord forum. A thread goes up when it's closed there: its file in `data/threads/<board>/`, its line in `threads.json`, and any images in `assets/posts/<board>/<thread>/`. Posts get the next free number as `id`.
+- **Dates** are in-world. The thread's era picks the first date, and later posts keep the real gaps between the Discord messages.
+- **The board** is the Discord thread's first tag that matches a board that isn't archived, or `general`.
+- **Characters** are added to `profiles.json` with `/character create`. `character` holds the roster name or the handle, never anything about the member behind it.
+- **Edits by hand** are safe: err. reads each file again right before it commits and changes only what it needs. On a mirrored thread, an edit made in Discord later replaces that post's `text` again, so fix mirrored posts with `/forum post edit`, which updates both.
+- **Hidden things** (`/forum post hide`, `/forum thread hide`) are taken out of the files and kept by err. until they're shown again. Anything that was ever committed stays in the repo's history, so a reveal stays secret only if it's hidden before it first goes up.
