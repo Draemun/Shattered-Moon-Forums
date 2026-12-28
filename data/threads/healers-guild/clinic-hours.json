@@ -1,0 +1,32 @@
+{
+  "id": "healers-guild/clinic-hours",
+  "board": "healers-guild",
+  "title": "Archway Street clinic - hours are now always",
+  "posts": [
+    {
+      "id": "1",
+      "author": "mendinghands",
+      "date": "2013-06-01T07:00:00",
+      "text": "The clinic is open day and night from now on. No appointments, no questions, no names unless you want to give one.\n\nWe have soldiers who can't sleep, families from up north who have nowhere to sleep, and people who simply want someone to sit with. All welcome.",
+      "agree": 66,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "northcamp_ula",
+      "date": "2013-06-02T20:40:18",
+      "text": "Thank you. My grandmother has been there every night this week. She says the tea is the best thing that has happened since the farm.",
+      "agree": 50,
+      "disagree": 0
+    },
+    {
+      "id": "3",
+      "author": "nurse_pim",
+      "date": "2013-06-02T21:00:00",
+      "text": "It's my tea. Tell her she can have the good mug.",
+      "agree": 38,
+      "disagree": 0,
+      "replyTo": "2"
+    }
+  ]
+}

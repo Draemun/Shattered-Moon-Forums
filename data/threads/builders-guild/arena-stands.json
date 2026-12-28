@@ -1,0 +1,49 @@
+{
+  "id": "builders-guild/arena-stands",
+  "board": "builders-guild",
+  "title": "Bridgetown Arena - new stands for the Apex Rush",
+  "posts": [
+    {
+      "id": "1",
+      "author": "stonemason_garr",
+      "date": "2004-07-05T08:00:00",
+      "text": "We are rebuilding the east stands at Bridgetown Arena before the season. Two rules from the Apex Rush board:\n\n1. The stands must survive a full crowd using Earthquake on the track at the same time.\n2. The stands must survive a full crowd using Earthquake on the track at the same time.\n\nThey wrote it twice. They mean it.",
+      "agree": 41,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "quarry_bess",
+      "date": "2004-07-05T09:30:20",
+      "text": "I can bring the north quarry granite. It does not care about Earthquake. Neither do I.",
+      "agree": 22,
+      "disagree": 0
+    },
+    {
+      "id": "3",
+      "author": "beamsandbolts",
+      "date": "2004-07-06T12:12:12",
+      "text": "Second inspector on every row.",
+      "agree": 30,
+      "disagree": 0
+    },
+    {
+      "id": "4",
+      "author": "stonemason_garr",
+      "date": "2004-07-06T12:30:00",
+      "text": "There isn't a second inspector rule yet, beams.",
+      "agree": 8,
+      "disagree": 0,
+      "replyTo": "3"
+    },
+    {
+      "id": "5",
+      "author": "beamsandbolts",
+      "date": "2004-07-06T12:31:00",
+      "text": "There should be.",
+      "agree": 26,
+      "disagree": 0,
+      "replyTo": "4"
+    }
+  ]
+}

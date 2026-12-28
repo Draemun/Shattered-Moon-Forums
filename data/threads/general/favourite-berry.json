@@ -1,0 +1,84 @@
+{
+  "id": "general/favourite-berry",
+  "board": "general",
+  "title": "settle this: best berry",
+  "posts": [
+    {
+      "id": "1",
+      "author": "keshari_kev",
+      "date": "2017-04-04T20:00:00",
+      "text": "oran is the best berry and i will not be taking questions",
+      "agree": 12,
+      "disagree": 9
+    },
+    {
+      "id": "2",
+      "author": "oldmanroot",
+      "date": "2017-04-04T20:14:31",
+      "text": "sitrus. oran is for children",
+      "agree": 20,
+      "disagree": 4,
+      "replyTo": "1"
+    },
+    {
+      "id": "3",
+      "author": "tailwind_tal",
+      "date": "2017-04-04T20:30:02",
+      "text": "lum. it fixes everything and tastes like nothing. perfect flying snack",
+      "agree": 9,
+      "disagree": 3
+    },
+    {
+      "id": "4",
+      "author": "fernleaf",
+      "date": "2017-04-04T21:00:48",
+      "text": "pecha pie. not the berry. the pie",
+      "agree": 27,
+      "disagree": 0
+    },
+    {
+      "id": "5",
+      "author": "keshari_kev",
+      "date": "2017-04-04T21:05:13",
+      "text": "pie is not a berry fernleaf",
+      "agree": 6,
+      "disagree": 0,
+      "replyTo": "4"
+    },
+    {
+      "id": "6",
+      "author": "fernleaf",
+      "date": "2017-04-04T21:05:55",
+      "text": "pie is better than a berry kev",
+      "agree": 31,
+      "disagree": 0,
+      "replyTo": "5"
+    },
+    {
+      "id": "7",
+      "author": "mossbloom",
+      "date": "2017-04-05T09:12:40",
+      "text": "as a grower i love you all equally. except whoever said rawst is good, that was a lie",
+      "agree": 22,
+      "disagree": 0
+    },
+    {
+      "id": "8",
+      "author": "boardmod_ren",
+      "date": "2017-04-05T10:00:00",
+      "text": "Nobody said rawst.",
+      "agree": 18,
+      "disagree": 0,
+      "replyTo": "7"
+    },
+    {
+      "id": "9",
+      "author": "mossbloom",
+      "date": "2017-04-05T10:02:30",
+      "text": "someone was thinking it",
+      "agree": 30,
+      "disagree": 0,
+      "replyTo": "8"
+    }
+  ]
+}

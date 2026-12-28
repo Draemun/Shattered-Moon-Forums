@@ -1,0 +1,50 @@
+{
+  "id": "rescue-guild/station-4-reopens",
+  "board": "rescue-guild",
+  "title": "Station 4 is open again",
+  "posts": [
+    {
+      "id": "1",
+      "author": "cinderwatch",
+      "date": "2013-03-03T08:00:00",
+      "text": "Station 4 is open. Night rota starts again Monday.\n\nWe lost Hollis and Marrow up north. Their hooks stay on the wall.\n\nIf you're back and you want your old shift, come and get it. If you're back and you can't do it anymore, come anyway. There's coffee. It's still terrible.",
+      "agree": 72,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "riptide_rookie",
+      "date": "2013-03-03T08:40:21",
+      "text": "I'll take nights.",
+      "agree": 30,
+      "disagree": 0,
+      "replyTo": "1"
+    },
+    {
+      "id": "3",
+      "author": "emberline",
+      "date": "2013-03-14T20:12:09",
+      "text": "New here. I'd like to join. Before anyone asks, yes, I'm a Fire type. I know how fire moves because I am one. I'm good in smoke.",
+      "agree": 25,
+      "disagree": 4
+    },
+    {
+      "id": "4",
+      "author": "riptide_rookie",
+      "date": "2013-03-14T20:30:47",
+      "text": "that is either the best or worst idea anyone has had at this station",
+      "agree": 33,
+      "disagree": 0,
+      "replyTo": "3"
+    },
+    {
+      "id": "5",
+      "author": "cinderwatch",
+      "date": "2013-03-15T07:05:30",
+      "text": "Tuesday. Training. Show up sober. Same as everyone.",
+      "agree": 40,
+      "disagree": 0,
+      "replyTo": "3"
+    }
+  ]
+}

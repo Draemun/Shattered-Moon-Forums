@@ -1,0 +1,41 @@
+{
+  "id": "explorers-guild/glacien-ruins",
+  "board": "explorers-guild",
+  "title": "The ruins at Glacien Hollow - worth the climb",
+  "posts": [
+    {
+      "id": "1",
+      "author": "lakeside_lou",
+      "date": "2015-06-02T17:20:00",
+      "text": "Took a group up to the frozen ruins in the hollow last week. Worth every step.\n\nYou can see the old walls under the ice, carvings and all. Nobody knows who built them. The basin is quiet, the air is clean, and the only thing that'll hurt you is the cold.",
+      "agree": 28,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "mapmaker_rook",
+      "date": "2015-06-02T19:05:41",
+      "text": "Stay off the upper pass. Foot only from marker 2. Same as always.",
+      "agree": 14,
+      "disagree": 0,
+      "replyTo": "1"
+    },
+    {
+      "id": "3",
+      "author": "lakeside_lou",
+      "date": "2015-06-03T08:30:10",
+      "text": "Someone from the Keshari Institute asked me about it. They want to bring students up one day. Geology and history in one trip. I told them it's perfect for it.",
+      "agree": 19,
+      "disagree": 0
+    },
+    {
+      "id": "4",
+      "author": "wanderfoot",
+      "date": "2015-06-03T09:12:55",
+      "text": "Tell them to bring more blankets than they think.",
+      "agree": 16,
+      "disagree": 0,
+      "replyTo": "3"
+    }
+  ]
+}

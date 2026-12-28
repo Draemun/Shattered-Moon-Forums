@@ -1,0 +1,41 @@
+{
+  "id": "security-guild/discharge-papers",
+  "board": "security-guild",
+  "title": "Discharge papers - where to get them, what to bring",
+  "posts": [
+    {
+      "id": "1",
+      "author": "sgt_ironhide",
+      "date": "2013-05-04T07:00:00",
+      "text": "If you served on the northern line and you still don't have your discharge papers, the depot is open Tuesdays and Thursdays.\n\nBring anything with your unit number on it. If you lost everything, bring someone who served with you. We will sort it out.",
+      "agree": 36,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "northcamp_ula",
+      "date": "2013-05-25T15:44:30",
+      "text": "And if we never served, but the war came to our house. Is there a paper for that?",
+      "agree": 54,
+      "disagree": 0
+    },
+    {
+      "id": "3",
+      "author": "sgt_ironhide",
+      "date": "2013-05-25T17:20:09",
+      "text": "No. There should be. I'll ask. I can't promise.",
+      "agree": 47,
+      "disagree": 0,
+      "replyTo": "2"
+    },
+    {
+      "id": "4",
+      "author": "constable_vey",
+      "date": "2013-05-26T08:10:43",
+      "text": "He asked. I watched him ask. They said it was a question for the council.",
+      "agree": 39,
+      "disagree": 0,
+      "replyTo": "3"
+    }
+  ]
+}

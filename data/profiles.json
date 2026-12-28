@@ -471,5 +471,113 @@
     "friends": [
       "shadowpaw99"
     ]
+  },
+  {
+    "id": "lakeside_lou",
+    "character": "",
+    "username": "lakeside_lou",
+    "rank": "Guide",
+    "icon": "",
+    "bio": "Guide at the Lake of Memories. I will get you there and back. Mostly.",
+    "joined": "2003-05-11",
+    "posts": 344,
+    "rep": {
+      "positive": 290,
+      "negative": 7
+    },
+    "friends": [
+      "wanderfoot",
+      "mapmaker_rook"
+    ]
+  },
+  {
+    "id": "harbourmaster_odo",
+    "character": "",
+    "username": "harbourmaster_odo",
+    "rank": "Harbourmaster",
+    "icon": "",
+    "bio": "Harbourmaster, Bridgetown docks. If it floats, I have a form for it.",
+    "joined": "2002-09-19",
+    "posts": 610,
+    "rep": {
+      "positive": 380,
+      "negative": 41
+    },
+    "friends": [
+      "copperscale",
+      "bridgetown_bargains"
+    ]
+  },
+  {
+    "id": "nurse_pim",
+    "character": "",
+    "username": "nurse_pim",
+    "rank": "Nurse",
+    "icon": "",
+    "bio": "Archway Street clinic. Started as a trainee, never left. Bring snacks.",
+    "joined": "2005-08-30",
+    "posts": 260,
+    "rep": {
+      "positive": 330,
+      "negative": 2
+    },
+    "friends": [
+      "mendinghands",
+      "fieldmedic_aster"
+    ]
+  },
+  {
+    "id": "quarry_bess",
+    "character": "",
+    "username": "quarry_bess",
+    "rank": "Quarry Master",
+    "icon": "",
+    "bio": "Quarry master. Rock type. I am the material and the contractor.",
+    "joined": "2003-02-07",
+    "posts": 402,
+    "rep": {
+      "positive": 377,
+      "negative": 19
+    },
+    "friends": [
+      "stonemason_garr",
+      "beamsandbolts"
+    ]
+  },
+  {
+    "id": "cadet_rowan",
+    "character": "",
+    "username": "cadet_rowan",
+    "rank": "Constable",
+    "icon": "",
+    "bio": "Joined as a cadet, still the one who gets sent for coffee.",
+    "joined": "2006-01-15",
+    "posts": 188,
+    "rep": {
+      "positive": 205,
+      "negative": 10
+    },
+    "friends": [
+      "constable_vey",
+      "sgt_ironhide"
+    ]
+  },
+  {
+    "id": "emberline",
+    "character": "",
+    "username": "emberline",
+    "rank": "Firefighter",
+    "icon": "",
+    "bio": "Fire type on a fire crew. Yes, people ask. I know how fire thinks.",
+    "joined": "2013-03-14",
+    "posts": 120,
+    "rep": {
+      "positive": 160,
+      "negative": 5
+    },
+    "friends": [
+      "cinderwatch",
+      "riptide_rookie"
+    ]
   }
 ]

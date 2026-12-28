@@ -1,0 +1,41 @@
+{
+  "id": "merchant-guild/docks-schedule",
+  "board": "merchant-guild",
+  "title": "Ship schedule, spring - Bridgetown docks",
+  "posts": [
+    {
+      "id": "1",
+      "author": "harbourmaster_odo",
+      "date": "2004-05-01T06:00:00",
+      "text": "Spring sailings out of Bridgetown docks:\n\n- The Grey Gull, east coast run, every fourth day. Wingull crew, so it leaves on time or it leaves without you.\n- The Lantern, Keshari and back, weekly. Slow, steady, carries anything.\n- The Old Shell, river barge, towed by a very patient Lapras named Bel. Do not rush Bel.\n\nPassengers register at the harbour office. Cargo registers at the harbour office. Everyone registers.",
+      "agree": 29,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "copperscale",
+      "date": "2004-05-01T08:12:19",
+      "text": "Guild cargo goes on The Lantern at the guild rate. Members, see the hall.",
+      "agree": 11,
+      "disagree": 3
+    },
+    {
+      "id": "3",
+      "author": "bridgetown_bargains",
+      "date": "2004-05-01T09:30:47",
+      "text": "bel is the best employee at the docks and she isnt even paid",
+      "agree": 37,
+      "disagree": 0,
+      "replyTo": "1"
+    },
+    {
+      "id": "4",
+      "author": "harbourmaster_odo",
+      "date": "2004-05-01T09:45:00",
+      "text": "Bel is paid in fish. Bel negotiated.",
+      "agree": 44,
+      "disagree": 0,
+      "replyTo": "3"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "scholars-guild/rings-of-light-gate",
+  "board": "scholars-guild",
+  "title": "A visit to the Rings of Light compound",
+  "posts": [
+    {
+      "id": "1",
+      "author": "archivist_quill",
+      "date": "2006-01-28T19:00:00",
+      "text": "I went to Keshari to ask the Rings of Light, in person, to let the Guild see their records. I was turned away at the gate, politely.\n\nWhat I did see, from the gate: a procession, a young one kneeling, and an old Pokemon placing something on their forehead. Small. It caught the light. The whole courtyard went silent for it.\n\nI'm writing it down because nobody else will.",
+      "agree": 33,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "brother_halden",
+      "date": "2006-01-29T07:00:00",
+      "text": "You saw the Relic. Few outsiders do. It was not meant for your notes.",
+      "agree": 4,
+      "disagree": 15,
+      "replyTo": "1"
+    },
+    {
+      "id": "3",
+      "author": "prof_tallow",
+      "date": "2006-01-29T09:12:30",
+      "text": "A gift from a god, kept in a box, shown to children. The oldest trick in religion.",
+      "agree": 10,
+      "disagree": 18,
+      "replyTo": "2"
+    },
+    {
+      "id": "4",
+      "author": "inkblot",
+      "date": "2006-01-29T10:00:41",
+      "text": "what did it look like though",
+      "agree": 14,
+      "disagree": 0,
+      "replyTo": "2"
+    },
+    {
+      "id": "5",
+      "author": "brother_halden",
+      "date": "2006-01-30T07:00:00",
+      "text": "Like a promise.",
+      "agree": 6,
+      "disagree": 8,
+      "replyTo": "4"
+    }
+  ]
+}

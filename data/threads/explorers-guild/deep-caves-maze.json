@@ -1,0 +1,50 @@
+{
+  "id": "explorers-guild/deep-caves-maze",
+  "board": "explorers-guild",
+  "title": "Deep Caves - the maze section",
+  "posts": [
+    {
+      "id": "1",
+      "author": "mapmaker_rook",
+      "date": "2006-03-09T22:30:00",
+      "text": "Three trips into the Deep Caves this month, and I can finally say it: the section past the dry falls is a maze. Not caves that happen to be confusing. A maze. Same turns, same widths, like someone meant it.\n\nI have mapped about a third. Rope at every junction. Do not go past my last rope.",
+      "agree": 33,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "wanderfoot",
+      "date": "2006-03-10T07:15:33",
+      "text": "Water carves strange shapes, Rook.",
+      "agree": 6,
+      "disagree": 4,
+      "replyTo": "1"
+    },
+    {
+      "id": "3",
+      "author": "mapmaker_rook",
+      "date": "2006-03-10T08:02:10",
+      "text": "Water doesn't carve right angles.",
+      "agree": 28,
+      "disagree": 0,
+      "replyTo": "2"
+    },
+    {
+      "id": "4",
+      "author": "archivist_quill",
+      "date": "2006-03-11T09:30:00",
+      "text": "If it's as dry and hidden as you say, it would be the safest place on Miralen to keep paper. One day the Guild should keep something down there.\n\nI'm only half joking.",
+      "agree": 26,
+      "disagree": 0
+    },
+    {
+      "id": "5",
+      "author": "inkblot",
+      "date": "2006-03-11T10:00:58",
+      "text": "a library in a maze. i would never leave",
+      "agree": 21,
+      "disagree": 0,
+      "replyTo": "4"
+    }
+  ]
+}

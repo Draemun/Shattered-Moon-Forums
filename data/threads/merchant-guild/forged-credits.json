@@ -1,0 +1,50 @@
+{
+  "id": "merchant-guild/forged-credits",
+  "board": "merchant-guild",
+  "title": "Forged credit notes going around",
+  "posts": [
+    {
+      "id": "1",
+      "author": "copperscale",
+      "date": "2006-08-11T10:00:00",
+      "text": "There are forged credit notes in the market. Good forgeries. The ink is right, the paper is nearly right. Hold it to the light and the guild mark is missing.\n\nIf you take one in, bring it to the hall. You will not be refunded, but you will be thanked.",
+      "agree": 22,
+      "disagree": 2
+    },
+    {
+      "id": "2",
+      "author": "bridgetown_bargains",
+      "date": "2006-08-11T11:05:33",
+      "text": "thanked. wonderful. i will feed my family with thanks",
+      "agree": 40,
+      "disagree": 1,
+      "replyTo": "1"
+    },
+    {
+      "id": "3",
+      "author": "constable_vey",
+      "date": "2006-08-11T14:20:00",
+      "text": "We know where they are coming from. Stop asking me, I cannot tell you, and yes it is who you think it is.",
+      "agree": 33,
+      "disagree": 0
+    },
+    {
+      "id": "4",
+      "author": "copperscale",
+      "date": "2006-08-11T14:31:10",
+      "text": "It is not who you think it is.",
+      "agree": 9,
+      "disagree": 20,
+      "replyTo": "3"
+    },
+    {
+      "id": "5",
+      "author": "constable_vey",
+      "date": "2006-08-11T14:32:02",
+      "text": "Copperscale I did not say who.",
+      "agree": 61,
+      "disagree": 0,
+      "replyTo": "4"
+    }
+  ]
+}
