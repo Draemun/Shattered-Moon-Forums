@@ -1,4 +1,5 @@
 .page {
+    width: 92%;
     max-width: var(--page-width);
     margin: 0 auto;
     padding: 10px 8px 30px;
@@ -181,6 +182,7 @@ td.thead {
 
 @media (max-width: 640px) {
     .page {
+        width: 100%;
         padding: 6px 4px 20px;
     }
 
