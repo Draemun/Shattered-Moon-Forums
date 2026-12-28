@@ -67,7 +67,7 @@ function renderPost(markdown, profiles) {
     const profile = profiles.find(p => String(p.username).toLowerCase() === name.toLowerCase())
     return profile ? `${before}<a class="mention" href="#profile/${esc(profile.id)}">@${esc(profile.username)}</a>` : all
   })
-  return safeLinks(marked.parse(withMentions))
+  return safeLinks(marked.parse(withMentions, { breaks: true }))
 }
 
 function profileOf(profiles, id) {
