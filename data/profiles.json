@@ -607,5 +607,19 @@
       "negative": 0
     },
     "friends": []
+  },
+  {
+    "id": "moss",
+    "character": "moss",
+    "username": "moss",
+    "icon": "",
+    "bio": "",
+    "joined": "",
+    "posts": 0,
+    "rep": {
+      "positive": 0,
+      "negative": 0
+    },
+    "friends": []
   }
 ]
