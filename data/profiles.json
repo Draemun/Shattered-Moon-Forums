@@ -589,8 +589,8 @@
     "joined": "",
     "posts": 0,
     "rep": {
-      "positive": 0,
-      "negative": 0
+      "positive": 40,
+      "negative": 14
     },
     "friends": []
   },
@@ -603,8 +603,8 @@
     "joined": "",
     "posts": 0,
     "rep": {
-      "positive": 0,
-      "negative": 0
+      "positive": 42,
+      "negative": 2
     },
     "friends": []
   },
@@ -617,8 +617,8 @@
     "joined": "",
     "posts": 0,
     "rep": {
-      "positive": 0,
-      "negative": 0
+      "positive": 36,
+      "negative": 2
     },
     "friends": []
   }
