@@ -84,17 +84,19 @@ function profileLink(profile, inner, cls = '') {
   return `<a class="${cls}" href="#profile/${esc(profile.id)}">${inner}</a>`
 }
 
-function rankBadge(profile) {
+function userLink(profiles, id) {
+  const profile = profileOf(profiles, id)
+  return profileLink(profile, esc(profile.username), 'username')
+}
+
+function rankLine(profile) {
   if (!profile.rank) return ''
   const color = /^#[0-9a-f]{3,8}$/i.test(profile.rankColor ?? '') ? ` style="color:${profile.rankColor}"` : ''
   return `<div class="rank"${color}>${esc(profile.rank)}</div>`
 }
 
-function votes(agree, disagree, cls) {
-  return `<div class="votes ${cls}">
-    <div class="vote"><span class="vote-label vote-up">Agree</span><span class="vote-count">${Number(agree) || 0}</span></div>
-    <div class="vote"><span class="vote-label vote-down">Disagree</span><span class="vote-count">${Number(disagree) || 0}</span></div>
-  </div>`
+function rating(agree, disagree) {
+  return `<span class="vote-up">+${Number(agree) || 0}</span> / <span class="vote-down">-${Number(disagree) || 0}</span>`
 }
 
 function sortThreads(threads) {
@@ -102,6 +104,14 @@ function sortThreads(threads) {
     (b.pinned ? 1 : 0) - (a.pinned ? 1 : 0) || String(b.lastDate ?? b.date).localeCompare(String(a.lastDate ?? a.date)))
 }
 
-function panelMessage(title, text) {
-  return `<section class="panel message-panel"><h1>${esc(title)}</h1><p>${esc(text)}</p></section>`
+function crumbs(parts) {
+  const links = parts.map(([label, href]) => href ? `<a href="${esc(href)}">${esc(label)}</a>` : `<b>${esc(label)}</b>`)
+  return `<table class="tborder crumbs" cellspacing="1" cellpadding="0"><tr><td class="alt1 crumbs-cell">${links.join(' <span class="crumb-sep">&gt;</span> ')}</td></tr></table>`
+}
+
+function messageBox(title, text) {
+  return `<table class="tborder message-box" cellspacing="1" cellpadding="0">
+    <tr><td class="tcat">${esc(title)}</td></tr>
+    <tr><td class="alt1 message-cell">${esc(text)}</td></tr>
+  </table>`
 }

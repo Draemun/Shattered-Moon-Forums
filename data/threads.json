@@ -10,7 +10,8 @@
     "disagree": 0,
     "replies": 0,
     "pinned": true,
-    "excerpt": "Hello everyone, and welcome. This is a sample thread."
+    "excerpt": "Hello everyone, and welcome. This is a sample thread.",
+    "lastAuthor": "admin"
   },
   {
     "id": "general/hello",
@@ -22,6 +23,7 @@
     "agree": 3,
     "disagree": 1,
     "replies": 1,
-    "excerpt": "Is anyone here? This is a sample thread."
+    "excerpt": "Is anyone here? This is a sample thread.",
+    "lastAuthor": "admin"
   }
 ]

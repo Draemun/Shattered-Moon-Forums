@@ -3,6 +3,7 @@
 How the forum site is built, where its data lives, and how to change it by hand.
 
 - It's a static site, like the Shattered Moon website: plain HTML, CSS and JavaScript, with no build step.
+- It looks like an early-2000s message board: everything is in bordered tables with a title bar, column headings and alternating row colours, in small Verdana.
 - There is one HTML file ([index.html](../index.html)). Every page is drawn by a JavaScript function into `<main id="app">`.
 - Pages are picked by the URL hash, like `#thread/general/hello`.
 - Everything the forum shows (boards, threads, posts, profiles) is JSON in [data/](../data/). err. writes these files from Discord. They can also be edited by hand.
@@ -21,31 +22,31 @@ Then open the address it prints.
 ## Folder layout
 
 ```
-index.html               The page shell: header, nav, <main id="app">, every <script> and stylesheet
+index.html               The page shell: logo and "Welcome, Guest" box, nav bar, <main id="app">, footer
 robots.txt               Blocks search engines
 .nojekyll                Tells GitHub Pages to serve the files as they are
 
 scripts/
-  util.js                Loading, escaping, dates, markdown, avatars, votes
+  util.js                Loading, escaping, dates, markdown, avatars, ratings, breadcrumbs, message boxes
   data.js                Where each kind of data is loaded from
-  router.js              The routes, the header and nav, and drawing pages
+  router.js              The routes, the title, nav and footer from site.json, and drawing pages
   pages/
-    home.js              Home and board pages: the notice and the thread cards
-    thread.js            A thread and its posts
-    profile.js           A profile: icon, details, rep, friends, bio, threads
+    home.js              Home (announcement, boards by category, statistics) and board pages (thread lists)
+    thread.js            A thread: one table per post, user details on the left
+    profile.js           A profile: icon, details, rep, bio, threads started, friends
     page.js              Markdown pages from content/, and the not-found and error pages
 
 styles/
-  base.css               Colours (variables at the top), fonts, the faint starry background
-  layout.css             The black top bar with the title and links, panels, avatars, votes
-  home.css               Notice and thread card grid
+  base.css               Colours (variables at the top) and fonts
+  layout.css             The table frame, title bars and rows, header, nav bar, breadcrumbs, avatars
+  home.css               Board and thread lists
   thread.css             Posts
   profile.css            Profile pages
   content.css            Markdown pages
 
 content/                 Markdown pages: rules.md, contact.md, login.md
 data/
-  site.json              Title, footer, notice, nav links
+  site.json              Title, tagline, announcement, nav links, footer
   boards.json            The boards
   profiles.json          Every profile
   threads.json           Every thread's summary, for the home page, boards and profiles
@@ -61,8 +62,8 @@ docs/                    This file
 
 | Hash | Page |
 |---|---|
-| `#home` or nothing | Every thread, pinned first, then the most recently active |
-| `#board/<slug>` | One board's threads |
+| `#home` or nothing | The announcement, every board grouped by category with its thread and post counts and last post, and statistics |
+| `#board/<slug>` | One board's threads, pinned ("Sticky") first, then the most recently active |
 | `#thread/<board>/<thread>` | A thread |
 | `#profile/<id>` | A profile |
 | `#page/<name>` | `content/<name>.md` |
@@ -78,20 +79,22 @@ err. keeps these in step. When editing by hand, keep them in step too: a new thr
 ```json
 {
   "title": "Shattered Moon Forums",
-  "footer": "Shattered Moon Forums",
-  "notice": "Markdown shown in the box on the left of the home page. Leave it empty for no box.",
-  "nav": {
-    "left": [{ "label": "Home", "route": "home" }, { "label": "News", "route": "board/news" }],
-    "right": [{ "label": "Rules", "route": "page/rules" }]
-  }
+  "tagline": "Small text under the title",
+  "noticeTitle": "Announcement",
+  "notice": "Markdown shown in a box at the top of the home page. Leave it empty for no box.",
+  "footer": "First footer line",
+  "poweredBy": "Second footer line",
+  "nav": [{ "label": "Home", "route": "home" }, { "label": "News", "route": "board/news" }]
 }
 ```
 
 ### boards.json
 
 ```json
-[{ "slug": "general", "title": "General", "description": "Talk about anything." }]
+[{ "slug": "general", "title": "General", "description": "Talk about anything.", "category": "Community" }]
 ```
+
+Boards with the same `category` share a table on the home page, in the order they appear here. Without one, a board goes under "Forums".
 
 ### profiles.json
 
@@ -127,6 +130,7 @@ One summary per thread:
   "author": "newmember",
   "date": "2001-05-13T10:02:11",
   "lastDate": "2001-05-13T11:30:25",
+  "lastAuthor": "admin",
   "agree": 3,
   "disagree": 1,
   "replies": 1,
@@ -135,7 +139,7 @@ One summary per thread:
 }]
 ```
 
-`agree` and `disagree` are the first post's, shown on the thread card.
+`agree` and `disagree` are the first post's, shown as the thread's Rating. `lastDate` and `lastAuthor` are the newest post's, shown as Last Post. `replies` is the number of posts after the first.
 
 ### threads/&lt;board&gt;/&lt;thread&gt;.json
 
@@ -160,7 +164,7 @@ One summary per thread:
 
 - **Dates** are written `YYYY-MM-DDTHH:MM:SS` and shown as `YYYY/MM/DD at HH:MM:SS`, exactly as written, with no time zone change. In-world dates like 2001 work.
 - **`author`** is a profile id. A missing profile shows the id as the name, with an empty icon and no link.
-- **`replyTo`** shows "reply to text:@name ..." above the post. Clicking it jumps to the original post.
+- **`replyTo`** shows a quote box, "originally posted by name", with the start of that post. Clicking it jumps to the original.
 
 ## Text and safety
 
@@ -170,10 +174,10 @@ One summary per thread:
 
 ## Adding things by hand
 
-- **A board:** add it to `boards.json`. For a link in the nav, add `{ "label": "...", "route": "board/<slug>" }` to `site.json`.
+- **A board:** add it to `boards.json`. For a link in the nav bar, add `{ "label": "...", "route": "board/<slug>" }` to `nav` in `site.json`.
 - **A content page:** add `content/<name>.md`, and link to `#page/<name>`.
 - **A thread:** add `data/threads/<board>/<thread>.json` and its summary in `threads.json`.
-- **A post:** add it to the end of the thread's `posts`, then update `lastDate` and `replies` in `threads.json`.
+- **A post:** add it to the end of the thread's `posts`, then update `lastDate`, `lastAuthor` and `replies` in `threads.json`.
 
 ## Styling
 
@@ -182,4 +186,4 @@ One summary per thread:
 
 ## Caching after changes
 
-Phones keep old copies of CSS and JS. `index.html` loads each with a version number (`styles/home.css?v=1`). **Raise the number whenever you change that file.** Data files are always loaded fresh.
+Phones keep old copies of CSS and JS. `index.html` loads each with a version number (`styles/home.css?v=3`). **Raise the number whenever you change that file.** Data files are always loaded fresh.

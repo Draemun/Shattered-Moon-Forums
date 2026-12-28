@@ -5,39 +5,46 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow, noarchive">
     <title>Forums</title>
-    <link rel="stylesheet" href="styles/base.css?v=2">
-    <link rel="stylesheet" href="styles/layout.css?v=2">
-    <link rel="stylesheet" href="styles/home.css?v=2">
-    <link rel="stylesheet" href="styles/thread.css?v=2">
-    <link rel="stylesheet" href="styles/profile.css?v=2">
-    <link rel="stylesheet" href="styles/content.css?v=2">
+    <link rel="stylesheet" href="styles/base.css?v=3">
+    <link rel="stylesheet" href="styles/layout.css?v=3">
+    <link rel="stylesheet" href="styles/home.css?v=3">
+    <link rel="stylesheet" href="styles/thread.css?v=3">
+    <link rel="stylesheet" href="styles/profile.css?v=3">
+    <link rel="stylesheet" href="styles/content.css?v=3">
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 </head>
 <body>
-    <div class="stars" aria-hidden="true"></div>
-
-    <header class="site-header">
-        <div class="header-inner">
-            <a href="#home" class="site-title" id="siteTitle">Forums</a>
-            <nav class="site-nav">
-                <div class="nav-group" id="navLeft"></div>
-                <div class="nav-group nav-right" id="navRight"></div>
-            </nav>
-        </div>
-    </header>
-
     <div class="page">
+        <table class="tborder header-table" cellspacing="1" cellpadding="0">
+            <tr>
+                <td class="logo-cell">
+                    <a href="#home" class="site-title" id="siteTitle">Forums</a>
+                    <div class="site-tagline" id="siteTagline"></div>
+                </td>
+                <td class="welcome-cell">
+                    <div class="welcome">Welcome, <b>Guest</b>.</div>
+                    <div class="smallfont"><a href="#page/login">Log in</a> or <a href="#page/login">register</a>.</div>
+                </td>
+            </tr>
+        </table>
+
+        <table class="tborder navbar" cellspacing="1" cellpadding="0">
+            <tr>
+                <td class="navbar-cell" id="navLinks"></td>
+            </tr>
+        </table>
+
         <main id="app"></main>
 
-        <footer class="site-footer" id="siteFooter"></footer>
+        <div class="site-footer smallfont" id="siteFooter"></div>
     </div>
 
-    <script src="scripts/util.js?v=2"></script>
-    <script src="scripts/data.js?v=2"></script>
-    <script src="scripts/pages/home.js?v=2"></script>
-    <script src="scripts/pages/thread.js?v=2"></script>
-    <script src="scripts/pages/profile.js?v=2"></script>
-    <script src="scripts/pages/page.js?v=2"></script>
-    <script src="scripts/router.js?v=2"></script>
+    <script src="scripts/util.js?v=3"></script>
+    <script src="scripts/data.js?v=3"></script>
+    <script src="scripts/pages/home.js?v=3"></script>
+    <script src="scripts/pages/thread.js?v=3"></script>
+    <script src="scripts/pages/profile.js?v=3"></script>
+    <script src="scripts/pages/page.js?v=3"></script>
+    <script src="scripts/router.js?v=3"></script>
 </body>
 </html>

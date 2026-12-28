@@ -1,36 +1,35 @@
 :root {
-    --page-width: 1180px;
-    --night: #000000;
-    --bar: #050507;
-    --bar-line: #1f1f27;
-    --panel: #101014;
-    --panel-line: #26262f;
-    --card: #16161c;
-    --card-hover: #1d1d25;
-    --card-line: #2b2b35;
-    --text: #e4e4e8;
-    --text-soft: #8b8b96;
-    --link: #a78bfa;
+    --page-width: 980px;
+    --page-bg: #0b0b0f;
+    --border: #000000;
+    --frame: #2b2b38;
+    --tcat-top: #3e3560;
+    --tcat-bottom: #241f3a;
+    --tcat-text: #ffffff;
+    --thead: #1c1c26;
+    --thead-text: #b4b4c6;
+    --alt1: #15151c;
+    --alt2: #1b1b24;
+    --text: #d8d8e0;
+    --text-soft: #8e8ea0;
+    --link: #b9a6ff;
+    --link-hover: #ffffff;
     --accent: #8b5cf6;
-    --agree: #4ade80;
-    --disagree: #f87171;
-    --radius: 2px;
+    --agree: #5fd17a;
+    --disagree: #ff7a7a;
 }
 
 * {
-    margin: 0;
-    padding: 0;
     box-sizing: border-box;
 }
 
 body {
-    font-family: Verdana, Tahoma, Geneva, sans-serif;
-    font-size: 13px;
-    line-height: 1.5;
+    margin: 0;
+    font-family: Verdana, Tahoma, Arial, sans-serif;
+    font-size: 11px;
+    line-height: 1.45;
     color: var(--text);
-    background: var(--night);
-    min-height: 100vh;
-    overflow-x: hidden;
+    background: var(--page-bg);
 }
 
 a {
@@ -39,6 +38,7 @@ a {
 }
 
 a:hover {
+    color: var(--link-hover);
     text-decoration: underline;
 }
 
@@ -46,27 +46,28 @@ img {
     max-width: 100%;
 }
 
-.stars {
-    position: fixed;
-    inset: 0;
-    z-index: 0;
-    pointer-events: none;
-    background-image:
-        radial-gradient(1px 1px at 12% 18%, #fff 50%, transparent 51%),
-        radial-gradient(1px 1px at 27% 72%, #fff 50%, transparent 51%),
-        radial-gradient(1.5px 1.5px at 41% 33%, #fff 50%, transparent 51%),
-        radial-gradient(1px 1px at 58% 84%, #dfe6ff 50%, transparent 51%),
-        radial-gradient(1px 1px at 66% 12%, #fff 50%, transparent 51%),
-        radial-gradient(1.5px 1.5px at 79% 58%, #fff 50%, transparent 51%),
-        radial-gradient(1px 1px at 91% 27%, #cfd8ff 50%, transparent 51%),
-        radial-gradient(1px 1px at 7% 91%, #fff 50%, transparent 51%),
-        radial-gradient(1px 1px at 35% 6%, #fff 50%, transparent 51%),
-        radial-gradient(1px 1px at 86% 93%, #fff 50%, transparent 51%);
-    background-size: 420px 420px;
-    opacity: 0.45;
+p,
+ul,
+ol,
+h1,
+h2,
+h3,
+blockquote {
+    margin: 0;
 }
 
-.empty {
-    color: var(--text-soft);
-    font-style: italic;
+table {
+    border-collapse: separate;
+}
+
+.smallfont {
+    font-size: 10px;
+}
+
+.vote-up {
+    color: var(--agree);
+}
+
+.vote-down {
+    color: var(--disagree);
 }

@@ -1,39 +1,33 @@
-.content-panel {
-    max-width: 860px;
-    margin: 0 auto;
-    padding: 18px 22px;
+.content-cell {
+    padding: 10px 12px !important;
+    font-size: 12px;
     overflow-wrap: anywhere;
 }
 
-.content-panel h1 {
-    font-size: 22px;
-    margin-bottom: 10px;
+.content-cell h2 {
+    font-size: 13px;
+    margin: 12px 0 4px;
 }
 
-.content-panel h2 {
-    font-size: 17px;
-    margin: 16px 0 6px;
+.content-cell p + p,
+.content-cell p + ul,
+.content-cell ul + p,
+.content-cell p + ol {
+    margin-top: 8px;
 }
 
-.content-panel p + p,
-.content-panel p + ul,
-.content-panel ul + p,
-.content-panel p + ol {
-    margin-top: 10px;
-}
-
-.content-panel ul,
-.content-panel ol {
+.content-cell ul,
+.content-cell ol {
     padding-left: 22px;
 }
 
-.content-panel table {
+.content-cell table {
     border-collapse: collapse;
-    margin: 10px 0;
+    margin: 8px 0;
 }
 
-.content-panel th,
-.content-panel td {
-    border: 1px solid var(--panel-line);
-    padding: 4px 8px;
+.content-cell th,
+.content-cell td {
+    border: 1px solid var(--frame);
+    padding: 3px 6px;
 }
