@@ -1,0 +1,33 @@
+{
+  "id": "scholars-guild/feral-age-carvings",
+  "board": "scholars-guild",
+  "title": "Feral Age bone carvings - new finds from the north",
+  "posts": [
+    {
+      "id": "1",
+      "author": "prof_tallow",
+      "date": "2014-08-12T15:00:00",
+      "text": "The rebuilding up north turned up a set of carved bones in a collapsed shelter. Feral Age, without doubt.\n\nTerritory marks, pack counts, and on the largest bone, a circle with nothing in it. Every other mark on the bone is crowded. The circle is empty and the carver left a wide space around it.",
+      "agree": 25,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "archivist_quill",
+      "date": "2014-08-12T16:40:09",
+      "text": "Same as the cave drawings. Something big, no face, room left around it.",
+      "agree": 19,
+      "disagree": 0,
+      "replyTo": "1"
+    },
+    {
+      "id": "3",
+      "author": "prof_tallow",
+      "date": "2014-08-12T17:00:00",
+      "text": "Or a lake. Or the moon. I'll grant that it's something they wanted to stay away from.",
+      "agree": 22,
+      "disagree": 0,
+      "replyTo": "2"
+    }
+  ]
+}

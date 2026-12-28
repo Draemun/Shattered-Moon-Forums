@@ -1,0 +1,41 @@
+{
+  "id": "general/new-teacher",
+  "board": "general",
+  "title": "my sister got the job!!",
+  "posts": [
+    {
+      "id": "1",
+      "author": "fernleaf",
+      "date": "2019-08-28T21:00:00",
+      "text": "my sister got the teaching job at the keshari institute!! canopy class. shes been trying for 3 years\n\nshe already has a list of field trips she wants to do. she wont stop talking about the ruins up north",
+      "agree": 49,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "mossbloom",
+      "date": "2019-08-28T21:20:33",
+      "text": "oh thats wonderful. my sprig starts at the institute in a couple of years, i hope he gets her",
+      "agree": 27,
+      "disagree": 0,
+      "replyTo": "1"
+    },
+    {
+      "id": "3",
+      "author": "boardmod_ren",
+      "date": "2019-08-28T22:00:00",
+      "text": "Congratulations to her.",
+      "agree": 15,
+      "disagree": 0
+    },
+    {
+      "id": "4",
+      "author": "fernleaf",
+      "date": "2021-12-29T00:40:11",
+      "corrupted": "partial",
+      "text": "▒▒▒▒▒ shes been trying for 3 ▒▒▒▒▒▒▒▒▒ canopy ▒▒▒▒▒▒▒▒▒▒ the ruins ▒▒▒▒▒▒",
+      "agree": 0,
+      "disagree": 0
+    }
+  ]
+}

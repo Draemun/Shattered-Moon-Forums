@@ -1,0 +1,49 @@
+{
+  "id": "general/lotad-swimming",
+  "board": "general",
+  "title": "my lotad learned to swim (proud mum post)",
+  "posts": [
+    {
+      "id": "1",
+      "author": "mossbloom",
+      "date": "2016-05-22T17:00:00",
+      "text": "sprig swam across the pond by himself today!! he got halfway, panicked, remembered he is a water type, and finished\n\nhe wants a scarf like his cousins. a blue one. we are going to the market tomorrow",
+      "agree": 64,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "fernleaf",
+      "date": "2016-05-22T17:30:12",
+      "text": "tell him a teacher in canopy district is very proud of him. (my sister. she says hi)",
+      "agree": 28,
+      "disagree": 0,
+      "replyTo": "1"
+    },
+    {
+      "id": "3",
+      "author": "keshari_kev",
+      "date": "2016-05-22T18:05:40",
+      "text": "future serie a swimmer right there",
+      "agree": 21,
+      "disagree": 0
+    },
+    {
+      "id": "4",
+      "author": "oldmanroot",
+      "date": "2016-05-22T19:00:00",
+      "text": "well done little one",
+      "agree": 33,
+      "disagree": 0
+    },
+    {
+      "id": "5",
+      "author": "mossbloom",
+      "date": "2021-12-29T00:19:02",
+      "corrupted": "unreadable",
+      "text": "",
+      "agree": 0,
+      "disagree": 0
+    }
+  ]
+}

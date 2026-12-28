@@ -285,128 +285,6 @@
     ]
   },
   {
-    "id": "mossbloom",
-    "character": "",
-    "username": "mossbloom",
-    "rank": "Member",
-    "icon": "",
-    "bio": "keshari. two kids, one garden, zero free time",
-    "joined": "2009-04-18",
-    "posts": 64,
-    "rep": {
-      "positive": 88,
-      "negative": 1
-    },
-    "friends": [
-      "fernleaf",
-      "keshari_kev"
-    ]
-  },
-  {
-    "id": "keshari_kev",
-    "character": "",
-    "username": "keshari_kev",
-    "rank": "Member",
-    "icon": "",
-    "bio": "Keshari born and raised. If it happened in town I probably heard about it first.",
-    "joined": "2006-07-02",
-    "posts": 1203,
-    "rep": {
-      "positive": 640,
-      "negative": 71
-    },
-    "friends": [
-      "mossbloom",
-      "oldmanroot"
-    ]
-  },
-  {
-    "id": "fernleaf",
-    "character": "",
-    "username": "fernleaf",
-    "rank": "Member",
-    "icon": "",
-    "bio": "Canopy district. Tea, books, my sister's terrible jokes.",
-    "joined": "2014-01-09",
-    "posts": 211,
-    "rep": {
-      "positive": 190,
-      "negative": 8
-    },
-    "friends": [
-      "mossbloom"
-    ]
-  },
-  {
-    "id": "tailwind_tal",
-    "character": "",
-    "username": "tailwind_tal",
-    "rank": "Member",
-    "icon": "",
-    "bio": "Volunteer flier, northern passes. Eleven years in the air and counting.",
-    "joined": "2010-03-27",
-    "posts": 387,
-    "rep": {
-      "positive": 302,
-      "negative": 12
-    },
-    "friends": [
-      "keshari_kev"
-    ]
-  },
-  {
-    "id": "shadowpaw99",
-    "character": "",
-    "username": "shadowpaw99",
-    "rank": "Member",
-    "icon": "",
-    "bio": "veldenroot. nightshift gang. dont @ me before noon",
-    "joined": "2019-10-31",
-    "posts": 402,
-    "rep": {
-      "positive": 95,
-      "negative": 140
-    },
-    "friends": [
-      "tailwind_tal"
-    ]
-  },
-  {
-    "id": "oldmanroot",
-    "character": "",
-    "username": "oldmanroot",
-    "rank": "Member",
-    "icon": "",
-    "bio": "Been on this board longer than most of you have been hatched. Get off my lawn. It is a very big lawn.",
-    "joined": "2002-05-15",
-    "posts": 2290,
-    "rep": {
-      "positive": 1100,
-      "negative": 310
-    },
-    "friends": [
-      "keshari_kev"
-    ]
-  },
-  {
-    "id": "boardmod_ren",
-    "character": "",
-    "username": "boardmod_ren",
-    "rank": "Moderator",
-    "icon": "",
-    "bio": "General board moderator. Be decent to each other.",
-    "joined": "2003-08-08",
-    "posts": 1540,
-    "rep": {
-      "positive": 980,
-      "negative": 40
-    },
-    "friends": [
-      "keshari_kev",
-      "oldmanroot"
-    ]
-  },
-  {
     "id": "prof_tallow",
     "character": "",
     "username": "prof_tallow",
@@ -470,6 +348,236 @@
     },
     "friends": [
       "shadowpaw99"
+    ]
+  },
+  {
+    "id": "lakeside_lou",
+    "character": "",
+    "username": "lakeside_lou",
+    "rank": "Guide",
+    "icon": "",
+    "bio": "Guide at the Lake of Memories. I will get you there and back. Mostly.",
+    "joined": "2003-05-11",
+    "posts": 344,
+    "rep": {
+      "positive": 290,
+      "negative": 7
+    },
+    "friends": [
+      "wanderfoot",
+      "mapmaker_rook"
+    ]
+  },
+  {
+    "id": "harbourmaster_odo",
+    "character": "",
+    "username": "harbourmaster_odo",
+    "rank": "Harbourmaster",
+    "icon": "",
+    "bio": "Harbourmaster, Bridgetown docks. If it floats, I have a form for it.",
+    "joined": "2002-09-19",
+    "posts": 610,
+    "rep": {
+      "positive": 380,
+      "negative": 41
+    },
+    "friends": [
+      "copperscale",
+      "bridgetown_bargains"
+    ]
+  },
+  {
+    "id": "nurse_pim",
+    "character": "",
+    "username": "nurse_pim",
+    "rank": "Nurse",
+    "icon": "",
+    "bio": "Archway Street clinic. Started as a trainee, never left. Bring snacks.",
+    "joined": "2005-08-30",
+    "posts": 260,
+    "rep": {
+      "positive": 330,
+      "negative": 2
+    },
+    "friends": [
+      "mendinghands",
+      "fieldmedic_aster"
+    ]
+  },
+  {
+    "id": "quarry_bess",
+    "character": "",
+    "username": "quarry_bess",
+    "rank": "Quarry Master",
+    "icon": "",
+    "bio": "Quarry master. Rock type. I am the material and the contractor.",
+    "joined": "2003-02-07",
+    "posts": 402,
+    "rep": {
+      "positive": 377,
+      "negative": 19
+    },
+    "friends": [
+      "stonemason_garr",
+      "beamsandbolts"
+    ]
+  },
+  {
+    "id": "cadet_rowan",
+    "character": "",
+    "username": "cadet_rowan",
+    "rank": "Constable",
+    "icon": "",
+    "bio": "Joined as a cadet, still the one who gets sent for coffee.",
+    "joined": "2006-01-15",
+    "posts": 188,
+    "rep": {
+      "positive": 205,
+      "negative": 10
+    },
+    "friends": [
+      "constable_vey",
+      "sgt_ironhide"
+    ]
+  },
+  {
+    "id": "emberline",
+    "character": "",
+    "username": "emberline",
+    "rank": "Firefighter",
+    "icon": "",
+    "bio": "Fire type on a fire crew. Yes, people ask. I know how fire thinks.",
+    "joined": "2013-03-14",
+    "posts": 120,
+    "rep": {
+      "positive": 160,
+      "negative": 5
+    },
+    "friends": [
+      "cinderwatch",
+      "riptide_rookie"
+    ]
+  },
+  {
+    "id": "mossbloom",
+    "character": "",
+    "username": "mossbloom",
+    "rank": "Member",
+    "icon": "",
+    "bio": "keshari. two kids, one garden, zero free time",
+    "joined": "2013-06-18",
+    "posts": 64,
+    "rep": {
+      "positive": 88,
+      "negative": 1
+    },
+    "friends": [
+      "fernleaf",
+      "keshari_kev"
+    ]
+  },
+  {
+    "id": "keshari_kev",
+    "character": "",
+    "username": "keshari_kev",
+    "rank": "Member",
+    "icon": "",
+    "bio": "Keshari born and raised. If it happened in town I probably heard about it first.",
+    "joined": "2006-07-02",
+    "posts": 1203,
+    "rep": {
+      "positive": 640,
+      "negative": 71
+    },
+    "friends": [
+      "mossbloom",
+      "oldmanroot"
+    ]
+  },
+  {
+    "id": "fernleaf",
+    "character": "",
+    "username": "fernleaf",
+    "rank": "Member",
+    "icon": "",
+    "bio": "Canopy district. Tea, books, my sister's terrible jokes.",
+    "joined": "2014-01-09",
+    "posts": 211,
+    "rep": {
+      "positive": 190,
+      "negative": 8
+    },
+    "friends": [
+      "mossbloom"
+    ]
+  },
+  {
+    "id": "tailwind_tal",
+    "character": "",
+    "username": "tailwind_tal",
+    "rank": "Member",
+    "icon": "",
+    "bio": "Volunteer flier, northern passes. Been in the air since before the war.",
+    "joined": "2013-04-27",
+    "posts": 387,
+    "rep": {
+      "positive": 302,
+      "negative": 12
+    },
+    "friends": [
+      "keshari_kev"
+    ]
+  },
+  {
+    "id": "shadowpaw99",
+    "character": "",
+    "username": "shadowpaw99",
+    "rank": "Member",
+    "icon": "",
+    "bio": "veldenroot. nightshift gang. dont @ me before noon",
+    "joined": "2019-10-31",
+    "posts": 402,
+    "rep": {
+      "positive": 95,
+      "negative": 140
+    },
+    "friends": [
+      "tailwind_tal"
+    ]
+  },
+  {
+    "id": "oldmanroot",
+    "character": "",
+    "username": "oldmanroot",
+    "rank": "Member",
+    "icon": "",
+    "bio": "Been on this board longer than most of you have been hatched. Get off my lawn. It is a very big lawn.",
+    "joined": "2002-05-15",
+    "posts": 2290,
+    "rep": {
+      "positive": 1100,
+      "negative": 310
+    },
+    "friends": [
+      "keshari_kev"
+    ]
+  },
+  {
+    "id": "boardmod_ren",
+    "character": "",
+    "username": "boardmod_ren",
+    "rank": "Moderator",
+    "icon": "",
+    "bio": "General board moderator. Be decent to each other.",
+    "joined": "2003-08-08",
+    "posts": 1540,
+    "rep": {
+      "positive": 980,
+      "negative": 40
+    },
+    "friends": [
+      "keshari_kev",
+      "oldmanroot"
     ]
   }
 ]

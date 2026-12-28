@@ -1,0 +1,51 @@
+{
+  "id": "security-guild/cadet-intake",
+  "board": "security-guild",
+  "title": "Cadet intake - questions",
+  "posts": [
+    {
+      "id": "1",
+      "author": "cadet_rowan",
+      "date": "2006-01-20T21:00:00",
+      "text": "Started this week. Is it normal that I have been sent for coffee eleven times and have not been shown where my desk is",
+      "agree": 23,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "sgt_ironhide",
+      "date": "2006-01-21T06:00:00",
+      "text": "Yes.",
+      "agree": 31,
+      "disagree": 0,
+      "replyTo": "1"
+    },
+    {
+      "id": "3",
+      "author": "constable_vey",
+      "date": "2006-01-21T07:30:12",
+      "text": "You don't have a desk. Nobody has a desk. The desk is the market. Get your boots on.",
+      "agree": 28,
+      "disagree": 0,
+      "replyTo": "1"
+    },
+    {
+      "id": "4",
+      "author": "cadet_rowan",
+      "date": "2006-01-21T07:31:50",
+      "text": "coffee first?",
+      "agree": 26,
+      "disagree": 0,
+      "replyTo": "3"
+    },
+    {
+      "id": "5",
+      "author": "constable_vey",
+      "date": "2006-01-21T07:32:20",
+      "text": "Now you're learning.",
+      "agree": 33,
+      "disagree": 0,
+      "replyTo": "4"
+    }
+  ]
+}
