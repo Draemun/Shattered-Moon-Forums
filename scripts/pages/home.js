@@ -82,7 +82,7 @@ function threadRow(thread, profiles, alt, locked = false) {
       ${thread.pinned ? '<span class="sticky-tag">Sticky:</span> ' : ''}<a href="#thread/${esc(thread.id)}"${thread.corrupted ? ' class="title-corrupt"' : ''}><b>${esc(thread.title)}</b></a>
       <div class="smallfont">${userLink(profiles, thread.author)}</div>
     </td>
-    <td class="${a} col-last"><div class="smallfont">${thread.lastDate || thread.date ? formatDate(thread.lastDate ?? thread.date) : '????/??/??'}<br>by ${userLink(profiles, thread.lastAuthor ?? thread.author)}</div></td>
+    <td class="${a} col-last"><div class="smallfont">${thread.lastDate || thread.date ? formatDate(thread.lastDate ?? thread.date) : '??/??/??'}<br>by ${userLink(profiles, thread.lastAuthor ?? thread.author)}</div></td>
     <td class="${b} num col-replies">${Number(thread.replies) || 0}</td>
     <td class="${a} num col-rating">${rating(thread.agree, thread.disagree)}</td>
   </tr>`
