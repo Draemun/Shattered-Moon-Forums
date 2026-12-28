@@ -9,8 +9,13 @@
     "bio": "NAME: Admin\n\nABOUT ME: I run this place. Sample profile, replace or delete it.",
     "joined": "2001-02-03",
     "posts": 58,
-    "rep": { "positive": 120, "negative": 3 },
-    "friends": ["newmember"]
+    "rep": {
+      "positive": 120,
+      "negative": 3
+    },
+    "friends": [
+      "newmember"
+    ]
   },
   {
     "id": "newmember",
@@ -21,7 +26,262 @@
     "bio": "Just joined. Sample profile, replace or delete it.",
     "joined": "2001-05-12",
     "posts": 2,
-    "rep": { "positive": 1, "negative": 0 },
-    "friends": ["admin"]
+    "rep": {
+      "positive": 1,
+      "negative": 0
+    },
+    "friends": [
+      "admin"
+    ]
+  },
+  {
+    "id": "cinderwatch",
+    "character": "",
+    "username": "cinderwatch",
+    "rank": "Station Chief",
+    "icon": "",
+    "bio": "Chief of Station 4, Bridgetown. Twenty years on the hose. If you can read this, you are not at your post.",
+    "joined": "1997-02-11",
+    "posts": 412,
+    "rep": {
+      "positive": 380,
+      "negative": 12
+    },
+    "friends": [
+      "riptide_rookie",
+      "mendinghands",
+      "stonemason_garr"
+    ]
+  },
+  {
+    "id": "riptide_rookie",
+    "character": "",
+    "username": "riptide_rookie",
+    "rank": "Probationary",
+    "icon": "",
+    "bio": "New at Station 4. Water type. Still learning which end of the hose is which.",
+    "joined": "1999-03-04",
+    "posts": 37,
+    "rep": {
+      "positive": 41,
+      "negative": 3
+    },
+    "friends": [
+      "cinderwatch",
+      "fieldmedic_aster"
+    ]
+  },
+  {
+    "id": "wanderfoot",
+    "character": "",
+    "username": "wanderfoot",
+    "rank": "Pathfinder",
+    "icon": "",
+    "bio": "Sky mapper. Virevale born, nowhere raised. If it has a ridge, I have flown over it.",
+    "joined": "1996-08-20",
+    "posts": 655,
+    "rep": {
+      "positive": 512,
+      "negative": 40
+    },
+    "friends": [
+      "mapmaker_rook",
+      "copperscale"
+    ]
+  },
+  {
+    "id": "mapmaker_rook",
+    "character": "",
+    "username": "mapmaker_rook",
+    "rank": "Cartographer",
+    "icon": "",
+    "bio": "I draw the maps you get lost with. Corrections welcome, in writing.",
+    "joined": "1997-05-02",
+    "posts": 298,
+    "rep": {
+      "positive": 260,
+      "negative": 9
+    },
+    "friends": [
+      "wanderfoot",
+      "inkblot"
+    ]
+  },
+  {
+    "id": "sgt_ironhide",
+    "character": "",
+    "username": "sgt_ironhide",
+    "rank": "Sergeant",
+    "icon": "",
+    "bio": "Security Guild, northern line. Four arms, no patience.",
+    "joined": "1996-11-30",
+    "posts": 503,
+    "rep": {
+      "positive": 610,
+      "negative": 55
+    },
+    "friends": [
+      "constable_vey",
+      "stonemason_garr"
+    ]
+  },
+  {
+    "id": "constable_vey",
+    "character": "",
+    "username": "constable_vey",
+    "rank": "Constable",
+    "icon": "",
+    "bio": "City police, Bridgetown market district. Yes, I have your file.",
+    "joined": "1998-01-17",
+    "posts": 221,
+    "rep": {
+      "positive": 240,
+      "negative": 18
+    },
+    "friends": [
+      "sgt_ironhide",
+      "mendinghands"
+    ]
+  },
+  {
+    "id": "copperscale",
+    "character": "",
+    "username": "copperscale",
+    "rank": "Guild Factor",
+    "icon": "",
+    "bio": "Factor of the Merchants' Guild. Fair prices for registered members. Everyone else pays what the market bears.",
+    "joined": "1995-04-04",
+    "posts": 880,
+    "rep": {
+      "positive": 402,
+      "negative": 233
+    },
+    "friends": [
+      "wanderfoot"
+    ]
+  },
+  {
+    "id": "bridgetown_bargains",
+    "character": "",
+    "username": "bridgetown_bargains",
+    "rank": "Trader",
+    "icon": "",
+    "bio": "Stall 12, Bridgetown market. Berries, rope, lamp oil, gossip.",
+    "joined": "1998-09-09",
+    "posts": 144,
+    "rep": {
+      "positive": 120,
+      "negative": 30
+    },
+    "friends": [
+      "riptide_rookie"
+    ]
+  },
+  {
+    "id": "mendinghands",
+    "character": "",
+    "username": "mendinghands",
+    "rank": "Head Nurse",
+    "icon": "",
+    "bio": "Head nurse at the Archway Street clinic. Wash your hands.",
+    "joined": "1996-03-15",
+    "posts": 590,
+    "rep": {
+      "positive": 720,
+      "negative": 4
+    },
+    "friends": [
+      "fieldmedic_aster",
+      "cinderwatch",
+      "sgt_ironhide"
+    ]
+  },
+  {
+    "id": "fieldmedic_aster",
+    "character": "",
+    "username": "fieldmedic_aster",
+    "rank": "Field Medic",
+    "icon": "",
+    "bio": "Field medic. I have patched up worse than you.",
+    "joined": "1998-06-22",
+    "posts": 176,
+    "rep": {
+      "positive": 198,
+      "negative": 6
+    },
+    "friends": [
+      "mendinghands",
+      "riptide_rookie"
+    ]
+  },
+  {
+    "id": "archivist_quill",
+    "character": "",
+    "username": "archivist_quill",
+    "rank": "Senior Archivist",
+    "icon": "",
+    "bio": "Senior Archivist, Scholars' Guild library. Rubbings first, theories later.",
+    "joined": "1994-12-01",
+    "posts": 731,
+    "rep": {
+      "positive": 455,
+      "negative": 61
+    },
+    "friends": [
+      "inkblot"
+    ]
+  },
+  {
+    "id": "inkblot",
+    "character": "",
+    "username": "inkblot",
+    "rank": "Apprentice",
+    "icon": "",
+    "bio": "Apprentice at the library. I copy things. Sometimes I copy them right.",
+    "joined": "1999-02-14",
+    "posts": 89,
+    "rep": {
+      "positive": 77,
+      "negative": 21
+    },
+    "friends": [
+      "archivist_quill",
+      "mapmaker_rook"
+    ]
+  },
+  {
+    "id": "stonemason_garr",
+    "character": "",
+    "username": "stonemason_garr",
+    "rank": "Master Mason",
+    "icon": "",
+    "bio": "Master mason. I built half of Bridgetown and I will tell you about it.",
+    "joined": "1995-07-19",
+    "posts": 467,
+    "rep": {
+      "positive": 501,
+      "negative": 14
+    },
+    "friends": [
+      "beamsandbolts",
+      "cinderwatch"
+    ]
+  },
+  {
+    "id": "beamsandbolts",
+    "character": "",
+    "username": "beamsandbolts",
+    "rank": "Journeyman",
+    "icon": "",
+    "bio": "Journeyman, Builders' Guild. Scaffolds, beams and saying no to bad contractors.",
+    "joined": "1998-04-03",
+    "posts": 203,
+    "rep": {
+      "positive": 230,
+      "negative": 11
+    },
+    "friends": [
+      "stonemason_garr"
+    ]
   }
 ]

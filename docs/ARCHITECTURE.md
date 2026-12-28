@@ -96,6 +96,8 @@ err. keeps these in step. When editing by hand, keep them in step too: a new thr
 
 Boards with the same `category` share a table on the home page, in the order they appear here. Without one, a board goes under "Forums".
 
+`"archived": true` marks a dead board: a dashed folder and **[Archived]** on the home page, a note on the board, and "This thread is closed" under each of its threads. The Guild Halls boards use it.
+
 ### profiles.json
 
 ```json
@@ -164,6 +166,7 @@ One summary per thread:
 
 - **Dates** are written `YYYY-MM-DDTHH:MM:SS` and shown as `YYYY/MM/DD at HH:MM:SS`, exactly as written, with no time zone change. In-world dates like 2001 work.
 - **`author`** is a profile id. A missing profile shows the id as the name, with an empty icon and no link.
+- **`closed`** (on the thread, `"closed": true`) shows "This thread is closed" under it, for one thread on a live board.
 - **`replyTo`** shows a quote box, "originally posted by name", with the start of that post. Clicking it jumps to the original.
 
 ## Text and safety

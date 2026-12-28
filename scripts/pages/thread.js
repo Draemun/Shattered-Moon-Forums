@@ -62,7 +62,8 @@ function threadView({ thread, boards, profiles }) {
   const board = boards.find(b => b.slug === thread.board)
   const trail = crumbs([['Home', '#home'], ...(board ? [[board.title, `#board/${board.slug}`]] : []), [shorten(thread.title, 60)]])
   const posts = (thread.posts ?? []).map((p, i) => postView(p, i, thread, profiles)).join('')
-  return `${trail}${posts || messageBox('Empty thread', 'This thread has no posts.')}${trail}`
+  const closed = board?.archived || thread.closed ? '<table class="tborder" cellspacing="1" cellpadding="0"><tr><td class="alt2 archived-note">This thread is closed. No new replies can be made.</td></tr></table>' : ''
+  return `${trail}${posts || messageBox('Empty thread', 'This thread has no posts.')}${closed}${trail}`
 }
 
 async function threadPage(id) {

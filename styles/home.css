@@ -53,6 +53,24 @@
     width: 200px;
 }
 
+.folder-locked {
+    background: transparent;
+    border-style: dashed;
+    border-color: var(--text-soft);
+}
+
+.archived-tag {
+    font-size: 10px;
+    font-weight: bold;
+    color: var(--text-soft);
+}
+
+.archived-note {
+    text-align: center;
+    font-style: italic;
+    color: var(--text-soft);
+}
+
 .sticky-tag {
     font-weight: bold;
     color: var(--sticky);
