@@ -186,4 +186,4 @@ One summary per thread:
 
 ## Caching after changes
 
-Phones keep old copies of CSS and JS. `index.html` loads each with a version number (`styles/home.css?v=4`). **Raise the number whenever you change that file.** Data files are always loaded fresh.
+Phones keep old copies of CSS and JS. `index.html` loads each with a version number (`styles/home.css?v=5`). **Raise the number whenever you change that file.** Data files are always loaded fresh.
