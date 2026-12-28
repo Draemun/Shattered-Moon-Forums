@@ -167,6 +167,8 @@ One summary per thread:
 - **Dates** are written `YYYY-MM-DDTHH:MM:SS` and shown as `YYYY/MM/DD at HH:MM:SS`, exactly as written, with no time zone change. In-world dates like 2001 work.
 - **`author`** is a profile id. A missing profile shows the id as the name, with an empty icon and no link.
 - **`closed`** (on the thread, `"closed": true`) shows "This thread is closed" under it, for one thread on a live board.
+- **`corrupted`** (on a post) damages it. `"partial"` shows the text as plain monospace under "This post was damaged", with no markdown; write the broken bits into the text yourself with ▒. `"unreadable"` hides the text and shows a "Try to open" button that only ever gives read errors. A damaged post can leave out `date`, which shows as ????/??/??, and its `author` can be an id with no profile.
+- **`corrupted`** (on a thread index entry, `"corrupted": true`) lists the thread with a monospace title, and opening it shows "Thread could not be opened". It needs no thread file.
 - **`replyTo`** shows a quote box, "originally posted by name", with the start of that post. Clicking it jumps to the original.
 
 ## Text and safety
