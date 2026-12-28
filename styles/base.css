@@ -1,22 +1,20 @@
 :root {
-    --page-width: 1240px;
-    --night: #03040a;
-    --header-top: #2a303d;
-    --header-bottom: #07090e;
-    --header-text: #cfd6e4;
-    --nav-top: #fbfbfd;
-    --nav-bottom: #d6dae2;
-    --panel-top: #eceef3;
-    --panel-bottom: #cdd2db;
-    --card: #d4d8e0;
-    --card-hover: #e2e5eb;
-    --text: #15171c;
-    --text-soft: #4b505b;
-    --link: #3d2a8c;
-    --accent: #6d4bd8;
-    --agree: #1f8a3a;
-    --disagree: #b0201a;
-    --radius: 6px;
+    --page-width: 1180px;
+    --night: #000000;
+    --bar: #050507;
+    --bar-line: #1f1f27;
+    --panel: #101014;
+    --panel-line: #26262f;
+    --card: #16161c;
+    --card-hover: #1d1d25;
+    --card-line: #2b2b35;
+    --text: #e4e4e8;
+    --text-soft: #8b8b96;
+    --link: #a78bfa;
+    --accent: #8b5cf6;
+    --agree: #4ade80;
+    --disagree: #f87171;
+    --radius: 2px;
 }
 
 * {
@@ -26,8 +24,8 @@
 }
 
 body {
-    font-family: Tahoma, Verdana, Geneva, sans-serif;
-    font-size: 14px;
+    font-family: Verdana, Tahoma, Geneva, sans-serif;
+    font-size: 13px;
     line-height: 1.5;
     color: var(--text);
     background: var(--night);
@@ -65,7 +63,7 @@ img {
         radial-gradient(1px 1px at 35% 6%, #fff 50%, transparent 51%),
         radial-gradient(1px 1px at 86% 93%, #fff 50%, transparent 51%);
     background-size: 420px 420px;
-    opacity: 0.85;
+    opacity: 0.45;
 }
 
 .empty {

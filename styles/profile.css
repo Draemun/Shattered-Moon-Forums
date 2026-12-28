@@ -22,8 +22,8 @@
 
 .profile-card .rank {
     font-weight: bold;
-    font-size: 13px;
-    color: var(--accent);
+    font-size: 12px;
+    color: var(--link);
 }
 
 .profile-stats {
@@ -50,6 +50,7 @@
 }
 
 .friend {
+    border: 1px solid var(--card-line);
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -84,6 +85,7 @@
 }
 
 .profile-thread {
+    border: 1px solid var(--card-line);
     display: block;
     background: var(--card);
     border-radius: var(--radius);
@@ -98,7 +100,7 @@
 }
 
 .profile-thread-title {
-    font-size: 17px;
+    font-size: 15px;
     font-weight: bold;
     text-transform: uppercase;
 }
