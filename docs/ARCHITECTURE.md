@@ -36,8 +36,8 @@ scripts/
     page.js              Markdown pages from content/, and the not-found and error pages
 
 styles/
-  base.css               Colours (variables at the top), fonts, the starry background
-  layout.css             Header, nav, panels, avatars, votes
+  base.css               Colours (variables at the top), fonts, the faint starry background
+  layout.css             The black top bar with the title and links, panels, avatars, votes
   home.css               Notice and thread card grid
   thread.css             Posts
   profile.css            Profile pages
@@ -101,7 +101,7 @@ err. keeps these in step. When editing by hand, keep them in step too: a new thr
   "character": "The character behind it, for staff and err. Never shown on the site",
   "username": "admin",
   "rank": "Owner",
-  "rankColor": "#6d4bd8",
+  "rankColor": "#a78bfa",
   "icon": "assets/profiles/admin/icon.png",
   "bio": "Markdown",
   "joined": "2001-02-03",
@@ -112,7 +112,7 @@ err. keeps these in step. When editing by hand, keep them in step too: a new thr
 ```
 
 - `icon` can be empty. An empty icon shows a grey dashed square.
-- `rank` and `rankColor` are optional. The colour must be a hex code like `#6d4bd8`.
+- `rank` and `rankColor` are optional. The colour must be a hex code like `#a78bfa`.
 - `joined`, `posts` and `rep` are set by staff and never counted by the site, so they can say whatever the story needs.
 
 ### threads.json
