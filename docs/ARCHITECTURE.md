@@ -37,7 +37,7 @@ scripts/
     page.js              Markdown pages from content/, and the not-found and error pages
 
 styles/
-  base.css               Colours (variables at the top) and fonts
+  base.css               Colours (variables at the top), fonts and the starry background
   layout.css             The table frame, title bars and rows, header, nav bar, breadcrumbs, avatars
   home.css               Board and thread lists
   thread.css             Posts
@@ -186,4 +186,4 @@ One summary per thread:
 
 ## Caching after changes
 
-Phones keep old copies of CSS and JS. `index.html` loads each with a version number (`styles/home.css?v=3`). **Raise the number whenever you change that file.** Data files are always loaded fresh.
+Phones keep old copies of CSS and JS. `index.html` loads each with a version number (`styles/home.css?v=4`). **Raise the number whenever you change that file.** Data files are always loaded fresh.

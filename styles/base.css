@@ -1,22 +1,28 @@
 :root {
     --page-width: 980px;
-    --page-bg: #0b0b0f;
+    --page-bg: #03040a;
     --border: #000000;
-    --frame: #2b2b38;
-    --tcat-top: #3e3560;
-    --tcat-bottom: #241f3a;
-    --tcat-text: #ffffff;
-    --thead: #1c1c26;
-    --thead-text: #b4b4c6;
-    --alt1: #15151c;
-    --alt2: #1b1b24;
-    --text: #d8d8e0;
-    --text-soft: #8e8ea0;
-    --link: #b9a6ff;
-    --link-hover: #ffffff;
-    --accent: #8b5cf6;
-    --agree: #5fd17a;
-    --disagree: #ff7a7a;
+    --frame: #8d929e;
+    --tcat-top: #2a303d;
+    --tcat-bottom: #07090e;
+    --tcat-text: #cfd6e4;
+    --thead: #e3e6ec;
+    --thead-text: #2a2e37;
+    --nav-top: #fbfbfd;
+    --nav-bottom: #d6dae2;
+    --alt1: #d4d8e0;
+    --alt2: #c8ccd5;
+    --text: #15171c;
+    --text-soft: #4b505b;
+    --link: #3d2a8c;
+    --link-hover: #6d4bd8;
+    --accent: #6d4bd8;
+    --agree: #1f8a3a;
+    --disagree: #b0201a;
+    --well: #e8eaef;
+    --folder: #8a90a0;
+    --folder-new: #6d4bd8;
+    --sticky: #b07a12;
 }
 
 * {
@@ -70,4 +76,24 @@ table {
 
 .vote-down {
     color: var(--disagree);
+}
+
+.stars {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image:
+        radial-gradient(1px 1px at 12% 18%, #fff 50%, transparent 51%),
+        radial-gradient(1px 1px at 27% 72%, #fff 50%, transparent 51%),
+        radial-gradient(1.5px 1.5px at 41% 33%, #fff 50%, transparent 51%),
+        radial-gradient(1px 1px at 58% 84%, #dfe6ff 50%, transparent 51%),
+        radial-gradient(1px 1px at 66% 12%, #fff 50%, transparent 51%),
+        radial-gradient(1.5px 1.5px at 79% 58%, #fff 50%, transparent 51%),
+        radial-gradient(1px 1px at 91% 27%, #cfd8ff 50%, transparent 51%),
+        radial-gradient(1px 1px at 7% 91%, #fff 50%, transparent 51%),
+        radial-gradient(1px 1px at 35% 6%, #fff 50%, transparent 51%),
+        radial-gradient(1px 1px at 86% 93%, #fff 50%, transparent 51%);
+    background-size: 420px 420px;
+    opacity: 0.85;
 }

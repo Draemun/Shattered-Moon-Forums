@@ -55,7 +55,7 @@
 }
 
 .post-text code {
-    background: #0e0e13;
+    background: var(--well);
     padding: 0 3px;
 }
 
@@ -72,8 +72,8 @@
 }
 
 .quote-body {
-    background: #101016;
-    border: 1px inset #2b2b38;
+    background: var(--well);
+    border: 1px inset var(--frame);
     padding: 6px 8px;
     font-style: italic;
 }
