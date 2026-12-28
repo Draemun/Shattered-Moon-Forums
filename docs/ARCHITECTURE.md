@@ -68,7 +68,7 @@ docs/                    This file
 | `#profile/<id>` | A profile |
 | `#page/<name>` | `content/<name>.md` |
 
-Slugs and ids are lowercase letters, numbers and dashes only. Anything else shows "not found".
+Slugs and ids are lowercase letters, numbers and dashes only, and profile ids can also use `_`. Anything else shows "not found".
 
 ## The data files
 

@@ -2,7 +2,7 @@ const routes = [
   [/^(home)?$/, () => homePage()],
   [/^board\/([a-z0-9-]+)$/, m => boardPage(m[1])],
   [/^thread\/([a-z0-9-]+\/[a-z0-9-]+)$/, m => threadPage(m[1])],
-  [/^profile\/([a-z0-9-]+)$/, m => profilePage(m[1])],
+  [/^profile\/([a-z0-9_-]+)$/, m => profilePage(m[1])],
   [/^page\/([a-z0-9-]+)$/, m => contentPage(m[1])],
 ]
 
