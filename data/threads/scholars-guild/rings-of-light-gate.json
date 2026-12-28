@@ -46,6 +46,15 @@
       "agree": 6,
       "disagree": 8,
       "replyTo": "4"
+    },
+    {
+      "id": "6",
+      "author": "brother_halden",
+      "date": "2021-12-29T05:10:00",
+      "corrupted": "partial",
+      "text": "▒▒▒ the promise ▒▒▒▒▒▒▒▒▒▒ broken ▒▒▒ the Relic is ▒▒▒▒▒▒▒▒▒ warm",
+      "agree": 0,
+      "disagree": 0
     }
   ]
 }

@@ -53,6 +53,15 @@
       "agree": 28,
       "disagree": 0,
       "replyTo": "5"
+    },
+    {
+      "id": "7",
+      "author": "quarry_bess",
+      "date": "2021-12-29T06:00:00",
+      "corrupted": "partial",
+      "text": "The Archway is ▒▒▒▒▒ standing. Everything around it ▒▒▒▒▒▒▒▒▒▒ it is the only ▒▒▒▒▒ that is not moving",
+      "agree": 0,
+      "disagree": 0
     }
   ]
 }

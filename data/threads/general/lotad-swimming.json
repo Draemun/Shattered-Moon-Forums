@@ -35,6 +35,15 @@
       "text": "well done little one",
       "agree": 33,
       "disagree": 0
+    },
+    {
+      "id": "5",
+      "author": "mossbloom",
+      "date": "2021-12-29T00:19:02",
+      "corrupted": "unreadable",
+      "text": "",
+      "agree": 0,
+      "disagree": 0
     }
   ]
 }

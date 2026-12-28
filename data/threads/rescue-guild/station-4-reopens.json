@@ -45,6 +45,15 @@
       "agree": 40,
       "disagree": 0,
       "replyTo": "3"
+    },
+    {
+      "id": "6",
+      "author": "emberline",
+      "date": "2021-12-29T05:55:30",
+      "corrupted": "unreadable",
+      "text": "",
+      "agree": 0,
+      "disagree": 0
     }
   ]
 }
