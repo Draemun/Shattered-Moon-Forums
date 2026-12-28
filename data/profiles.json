@@ -579,5 +579,19 @@
       "keshari_kev",
       "oldmanroot"
     ]
+  },
+  {
+    "id": "whyer4",
+    "character": "WHYER4",
+    "username": "WHYER4",
+    "icon": "",
+    "bio": "",
+    "joined": "",
+    "posts": 0,
+    "rep": {
+      "positive": 0,
+      "negative": 0
+    },
+    "friends": []
   }
 ]
