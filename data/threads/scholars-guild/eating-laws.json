@@ -1,0 +1,67 @@
+{
+  "id": "scholars-guild/eating-laws",
+  "board": "scholars-guild",
+  "title": "The eating laws: when did \"neighbour\" stop meaning \"village\"?",
+  "posts": [
+    {
+      "id": "1",
+      "author": "prof_tallow",
+      "date": "2006-09-12T14:00:00",
+      "text": "Something for the Harmony Age people, since it's my one real subject.\n\nThe early village codes that forbid eating other Pokemon are not moral texts. Read the phrasing:\n\n- You do not eat your neighbour.\n- You do not eat the Pokemon of a village with whom you trade.\n- You do not eat anyone with whom you share a language.\n\nEach one is wider than the last, and each widening follows a trade route. The law didn't grow out of kindness. It grew out of ledgers.",
+      "agree": 34,
+      "disagree": 2
+    },
+    {
+      "id": "2",
+      "author": "inkblot",
+      "date": "2006-09-12T15:31:20",
+      "text": "so the first rule against eating each other was basically a trade agreement",
+      "agree": 21,
+      "disagree": 0,
+      "replyTo": "1"
+    },
+    {
+      "id": "3",
+      "author": "prof_tallow",
+      "date": "2006-09-12T15:40:02",
+      "text": "Yes. Which is why I find it hopeful, not grim. Logistics did what preaching never managed.",
+      "agree": 26,
+      "disagree": 1,
+      "replyTo": "2"
+    },
+    {
+      "id": "4",
+      "author": "archivist_quill",
+      "date": "2006-09-13T09:12:44",
+      "text": "The north and east codes come centuries later than the rest, and some of them were clearly signed under pressure. We hold one from the eastern coast where the ink of the prohibition is a different colour from the rest of the page.\n\nIt took a long time, and it was not always peaceful.",
+      "agree": 19,
+      "disagree": 0
+    },
+    {
+      "id": "5",
+      "author": "sgt_ironhide",
+      "date": "2006-09-14T22:05:37",
+      "text": "My grandmother's village up north was one of the late ones. She said her grandmother still called the southern traders 'the ones who count'.\n\nNot an insult. Just a description.",
+      "agree": 30,
+      "disagree": 0
+    },
+    {
+      "id": "6",
+      "author": "prof_tallow",
+      "date": "2006-09-15T08:44:18",
+      "text": "That is going in my lecture, Sergeant, with your permission.",
+      "agree": 12,
+      "disagree": 0,
+      "replyTo": "5"
+    },
+    {
+      "id": "7",
+      "author": "sgt_ironhide",
+      "date": "2006-09-15T09:01:50",
+      "text": "Granted. Spell her village right.",
+      "agree": 18,
+      "disagree": 0,
+      "replyTo": "6"
+    }
+  ]
+}
