@@ -32,12 +32,12 @@ function dateParts(value) {
 
 function formatDate(value) {
   const p = dateParts(value)
-  return p ? `${p.y}/${p.mo}/${p.d} at ${p.h}:${p.mi}:${p.s}` : esc(value)
+  return p ? `${p.y.slice(2)}/${p.mo}/${p.d} at ${p.h}:${p.mi}:${p.s}` : esc(value)
 }
 
 function formatDay(value) {
   const p = dateParts(value)
-  return p ? `${p.y}/${p.mo}/${p.d}` : esc(value)
+  return p ? `${p.y.slice(2)}/${p.mo}/${p.d}` : esc(value)
 }
 
 function shorten(text, max) {
