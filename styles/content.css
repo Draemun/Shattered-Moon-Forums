@@ -34,6 +34,6 @@
 
 .content-panel th,
 .content-panel td {
-    border: 1px solid #9aa1ae;
+    border: 1px solid var(--panel-line);
     padding: 4px 8px;
 }

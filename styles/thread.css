@@ -38,7 +38,7 @@
 }
 
 .thread-title {
-    font-size: 26px;
+    font-size: 22px;
     line-height: 1.15;
 }
 
@@ -78,13 +78,13 @@
 }
 
 .post-text blockquote {
-    border-left: 3px solid #9aa1ae;
+    border-left: 3px solid var(--panel-line);
     padding-left: 10px;
     color: var(--text-soft);
 }
 
 .post-text code {
-    background: rgba(0, 0, 0, 0.08);
+    background: rgba(255, 255, 255, 0.08);
     padding: 0 3px;
     border-radius: 3px;
 }
@@ -102,7 +102,7 @@
 
 .post-images img {
     max-height: 260px;
-    border: 1px solid #9aa1ae;
+    border: 1px solid var(--panel-line);
 }
 
 @media (max-width: 640px) {
