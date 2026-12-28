@@ -437,5 +437,39 @@
       "negative": 58
     },
     "friends": []
+  },
+  {
+    "id": "northcamp_ula",
+    "character": "",
+    "username": "northcamp_ula",
+    "rank": "Member",
+    "icon": "",
+    "bio": "From up north. Living by the Archway for now. For now has been a while.",
+    "joined": "2013-05-20",
+    "posts": 58,
+    "rep": {
+      "positive": 70,
+      "negative": 9
+    },
+    "friends": [
+      "mendinghands"
+    ]
+  },
+  {
+    "id": "velto_fan_club",
+    "character": "",
+    "username": "velto_fan_club",
+    "rank": "Member",
+    "icon": "",
+    "bio": "SERIE A OR NOTHING. chariot division supremacy. velto will win it all",
+    "joined": "2018-03-11",
+    "posts": 1660,
+    "rep": {
+      "positive": 300,
+      "negative": 290
+    },
+    "friends": [
+      "shadowpaw99"
+    ]
   }
 ]
