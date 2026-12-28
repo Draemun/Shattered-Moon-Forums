@@ -41,7 +41,7 @@
     "rank": "Station Chief",
     "icon": "",
     "bio": "Chief of Station 4, Bridgetown. Twenty years on the hose. If you can read this, you are not at your post.",
-    "joined": "1997-02-11",
+    "joined": "2001-02-11",
     "posts": 412,
     "rep": {
       "positive": 380,
@@ -57,10 +57,10 @@
     "id": "riptide_rookie",
     "character": "",
     "username": "riptide_rookie",
-    "rank": "Probationary",
+    "rank": "Firefighter",
     "icon": "",
-    "bio": "New at Station 4. Water type. Still learning which end of the hose is which.",
-    "joined": "1999-03-04",
+    "bio": "Station 4. Joined as a rookie, stayed for the coffee. Water type.",
+    "joined": "2004-03-04",
     "posts": 37,
     "rep": {
       "positive": 41,
@@ -78,7 +78,7 @@
     "rank": "Pathfinder",
     "icon": "",
     "bio": "Sky mapper. Virevale born, nowhere raised. If it has a ridge, I have flown over it.",
-    "joined": "1996-08-20",
+    "joined": "2000-08-20",
     "posts": 655,
     "rep": {
       "positive": 512,
@@ -96,7 +96,7 @@
     "rank": "Cartographer",
     "icon": "",
     "bio": "I draw the maps you get lost with. Corrections welcome, in writing.",
-    "joined": "1997-05-02",
+    "joined": "2001-05-02",
     "posts": 298,
     "rep": {
       "positive": 260,
@@ -114,7 +114,7 @@
     "rank": "Sergeant",
     "icon": "",
     "bio": "Security Guild, northern line. Four arms, no patience.",
-    "joined": "1996-11-30",
+    "joined": "2000-11-30",
     "posts": 503,
     "rep": {
       "positive": 610,
@@ -132,7 +132,7 @@
     "rank": "Constable",
     "icon": "",
     "bio": "City police, Bridgetown market district. Yes, I have your file.",
-    "joined": "1998-01-17",
+    "joined": "2002-01-17",
     "posts": 221,
     "rep": {
       "positive": 240,
@@ -150,7 +150,7 @@
     "rank": "Guild Factor",
     "icon": "",
     "bio": "Factor of the Merchants' Guild. Fair prices for registered members. Everyone else pays what the market bears.",
-    "joined": "1995-04-04",
+    "joined": "1999-04-04",
     "posts": 880,
     "rep": {
       "positive": 402,
@@ -167,7 +167,7 @@
     "rank": "Trader",
     "icon": "",
     "bio": "Stall 12, Bridgetown market. Berries, rope, lamp oil, gossip.",
-    "joined": "1998-09-09",
+    "joined": "2003-09-09",
     "posts": 144,
     "rep": {
       "positive": 120,
@@ -184,7 +184,7 @@
     "rank": "Head Nurse",
     "icon": "",
     "bio": "Head nurse at the Archway Street clinic. Wash your hands.",
-    "joined": "1996-03-15",
+    "joined": "2000-03-15",
     "posts": 590,
     "rep": {
       "positive": 720,
@@ -203,7 +203,7 @@
     "rank": "Field Medic",
     "icon": "",
     "bio": "Field medic. I have patched up worse than you.",
-    "joined": "1998-06-22",
+    "joined": "2002-06-22",
     "posts": 176,
     "rep": {
       "positive": 198,
@@ -221,7 +221,7 @@
     "rank": "Senior Archivist",
     "icon": "",
     "bio": "Senior Archivist, Scholars' Guild library. Rubbings first, theories later.",
-    "joined": "1994-12-01",
+    "joined": "1999-12-01",
     "posts": 731,
     "rep": {
       "positive": 455,
@@ -235,10 +235,10 @@
     "id": "inkblot",
     "character": "",
     "username": "inkblot",
-    "rank": "Apprentice",
+    "rank": "Archivist",
     "icon": "",
-    "bio": "Apprentice at the library. I copy things. Sometimes I copy them right.",
-    "joined": "1999-02-14",
+    "bio": "Started as an apprentice at the library. Still copying things. Sometimes I copy them right.",
+    "joined": "2004-02-14",
     "posts": 89,
     "rep": {
       "positive": 77,
@@ -256,7 +256,7 @@
     "rank": "Master Mason",
     "icon": "",
     "bio": "Master mason. I built half of Bridgetown and I will tell you about it.",
-    "joined": "1995-07-19",
+    "joined": "1999-07-19",
     "posts": 467,
     "rep": {
       "positive": 501,
@@ -274,7 +274,7 @@
     "rank": "Journeyman",
     "icon": "",
     "bio": "Journeyman, Builders' Guild. Scaffolds, beams and saying no to bad contractors.",
-    "joined": "1998-04-03",
+    "joined": "2003-04-03",
     "posts": 203,
     "rep": {
       "positive": 230,
