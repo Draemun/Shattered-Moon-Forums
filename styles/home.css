@@ -16,17 +16,17 @@
     width: 18px;
     height: 14px;
     margin: 0 auto;
-    background: #4a4a5a;
-    border: 1px solid #000;
+    background: var(--folder);
+    border: 1px solid var(--border);
     border-radius: 1px 4px 1px 1px;
 }
 
 .folder-new {
-    background: #8b7bd8;
+    background: var(--folder-new);
 }
 
 .folder-sticky {
-    background: #d8b45b;
+    background: var(--sticky);
 }
 
 .board-name a,
@@ -55,7 +55,7 @@
 
 .sticky-tag {
     font-weight: bold;
-    color: #d8b45b;
+    color: var(--sticky);
 }
 
 .stats-box td.alt1 {
