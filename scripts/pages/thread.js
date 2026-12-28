@@ -9,40 +9,66 @@ function replyLine(post, thread, profiles) {
   const original = thread.posts.find(p => p.id === post.replyTo)
   if (!original) return ''
   const who = profileOf(profiles, original.author)
-  return `<a class="post-reply" href="#thread/${esc(thread.id)}" data-post="${esc(original.id)}">reply to text:@${esc(who.username)} ${esc(shorten(plain(original.text), 14))}</a>`
+  return `<div class="quote">
+    <div class="quote-head smallfont">Quote: <a class="post-reply" href="#thread/${esc(thread.id)}" data-post="${esc(original.id)}">originally posted by <b>${esc(who.username)}</b></a></div>
+    <div class="quote-body">${esc(shorten(plain(original.text), 160))}</div>
+  </div>`
+}
+
+function userInfo(author) {
+  if (author.missing) return '<div class="smallfont">Unregistered</div>'
+  const rep = author.rep ?? {}
+  return `<div class="smallfont user-info">
+    <div>Join Date: ${formatDay(author.joined)}</div>
+    <div>Posts: ${Number(author.posts) || 0}</div>
+    <div>Rep: ${rating(rep.positive, rep.negative)}</div>
+  </div>`
 }
 
 function postView(post, index, thread, profiles) {
   const author = profileOf(profiles, post.author)
-  return `<article class="panel post" id="post-${esc(post.id)}">
-    <div class="post-author">
-      ${profileLink(author, avatar(author, 'large'))}
-      ${profileLink(author, esc(author.username), 'post-username')}
-      ${rankBadge(author)}
-      ${votes(post.agree, post.disagree, 'post-votes')}
-    </div>
-    <div class="post-body">
-      ${index === 0 ? `<h1 class="thread-title">${esc(thread.title)}</h1>` : ''}
-      <div class="post-date">${formatDate(post.date)}</div>
-      ${replyLine(post, thread, profiles)}
-      ${post.notice ? `<div class="post-notice">${esc(post.notice)}</div>` : ''}
-      <div class="post-text">${renderPost(post.text, profiles)}</div>
-      ${postImages(post)}
-    </div>
-  </article>`
+  return `<table class="tborder post" id="post-${esc(post.id)}" cellspacing="1" cellpadding="0">
+    <tr>
+      <td class="thead post-head" colspan="2">
+        <span class="post-date">${formatDate(post.date)}</span>
+        <span class="post-number">#${index + 1}</span>
+      </td>
+    </tr>
+    <tr>
+      <td class="alt2 post-author">
+        ${profileLink(author, `<b>${esc(author.username)}</b>`, 'post-username')}
+        ${rankLine(author)}
+        ${profileLink(author, avatar(author, 'post'))}
+        ${userInfo(author)}
+      </td>
+      <td class="alt1 post-body">
+        ${index === 0 ? `<div class="post-title"><b>${esc(thread.title)}</b></div>` : ''}
+        ${post.notice ? `<div class="post-notice">${esc(post.notice)}</div>` : ''}
+        ${replyLine(post, thread, profiles)}
+        <div class="post-text">${renderPost(post.text, profiles)}</div>
+        ${postImages(post)}
+      </td>
+    </tr>
+    <tr>
+      <td class="alt2 post-foot"></td>
+      <td class="alt1 post-foot smallfont">
+        <span class="post-rating">Agree <span class="vote-up">${Number(post.agree) || 0}</span> &middot; Disagree <span class="vote-down">${Number(post.disagree) || 0}</span></span>
+      </td>
+    </tr>
+  </table>`
 }
 
 function threadView({ thread, boards, profiles }) {
   const board = boards.find(b => b.slug === thread.board)
-  const crumbs = `<div class="crumbs"><a href="#home">Home</a> &rsaquo; ${board ? `<a href="#board/${esc(board.slug)}">${esc(board.title)}</a> &rsaquo; ` : ''}<span>${esc(shorten(thread.title, 60))}</span></div>`
+  const trail = crumbs([['Home', '#home'], ...(board ? [[board.title, `#board/${board.slug}`]] : []), [shorten(thread.title, 60)]])
   const posts = (thread.posts ?? []).map((p, i) => postView(p, i, thread, profiles)).join('')
-  return `<div class="layout-thread">${crumbs}${posts || '<p class="empty">This thread is empty.</p>'}</div>`
+  return `${trail}${posts || messageBox('Empty thread', 'This thread has no posts.')}${trail}`
 }
 
 async function threadPage(id) {
   const [boards, profiles] = await Promise.all([forum.boards(), forum.profiles()])
   const thread = await forum.thread(id).catch(() => null)
-  if (!thread) return panelMessage('Thread not found', 'This thread does not exist, or it was removed.')
+  if (!thread) return `${crumbs([['Home', '#home'], ['Error']])}${messageBox('Thread not found', 'This thread does not exist, or it was removed.')}`
   return threadView({ thread, boards, profiles })
 }
 
