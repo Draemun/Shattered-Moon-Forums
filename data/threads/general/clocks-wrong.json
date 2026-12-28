@@ -127,6 +127,24 @@
       "agree": 4,
       "disagree": 0,
       "replyTo": "14"
+    },
+    {
+      "id": "16",
+      "author": "shadowpaw99",
+      "date": "2021-12-29T01:01:01",
+      "corrupted": "partial",
+      "text": "its the same moment again\nits the same moment again\nits the same moment ag▒▒▒\nits the s▒▒▒ ▒▒▒▒▒▒ ▒▒▒▒▒\n▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒",
+      "agree": 0,
+      "disagree": 0
+    },
+    {
+      "id": "17",
+      "author": "oldmanroot",
+      "date": "2021-12-29T01:40:12",
+      "corrupted": "unreadable",
+      "text": "",
+      "agree": 0,
+      "disagree": 0
     }
   ]
 }
