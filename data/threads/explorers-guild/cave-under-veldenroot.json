@@ -43,6 +43,23 @@
       "text": "Went back with Inkblot from the Scholars. He heard it too.\n\nWe left. Not posting the way down.",
       "agree": 1,
       "disagree": 0
+    },
+    {
+      "id": "6",
+      "author": "mapmaker_rook",
+      "date": "2021-12-29T02:47:30",
+      "corrupted": "unreadable",
+      "text": "",
+      "agree": 0,
+      "disagree": 0
+    },
+    {
+      "id": "7",
+      "author": "▒▒▒▒▒▒",
+      "corrupted": "partial",
+      "text": "▒▒▒▒▒ the way down ▒▒▒▒▒▒▒▒▒▒▒▒▒ not posting ▒▒▒▒▒▒▒▒▒▒▒▒▒ it posted itself",
+      "agree": 0,
+      "disagree": 0
     }
   ]
 }
