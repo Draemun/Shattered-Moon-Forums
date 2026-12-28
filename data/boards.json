@@ -20,49 +20,42 @@
     "slug": "rescue-guild",
     "title": "Firefighters & Rescue Guild",
     "description": "Fire crews, flood teams and rescuers. Callouts, training and equipment.",
-    "category": "Guild Halls",
-    "archived": true
+    "category": "Guild Halls"
   },
   {
     "slug": "explorers-guild",
     "title": "Explorers' Guild",
     "description": "Expeditions, route reports and maps from the wild.",
-    "category": "Guild Halls",
-    "archived": true
+    "category": "Guild Halls"
   },
   {
     "slug": "security-guild",
     "title": "Security Guild",
     "description": "Military and police. Patrols, postings and call-ups.",
-    "category": "Guild Halls",
-    "archived": true
+    "category": "Guild Halls"
   },
   {
     "slug": "merchant-guild",
     "title": "Merchants' Guild",
     "description": "Trade routes, prices and caravans.",
-    "category": "Guild Halls",
-    "archived": true
+    "category": "Guild Halls"
   },
   {
     "slug": "healers-guild",
     "title": "Medics & Healers Guild",
     "description": "Clinics, remedies and field medicine.",
-    "category": "Guild Halls",
-    "archived": true
+    "category": "Guild Halls"
   },
   {
     "slug": "scholars-guild",
     "title": "Scholars' Guild",
     "description": "Research, archives and the old scripts.",
-    "category": "Guild Halls",
-    "archived": true
+    "category": "Guild Halls"
   },
   {
     "slug": "builders-guild",
     "title": "Builders' Guild",
     "description": "Stonework, bridges and engineering.",
-    "category": "Guild Halls",
-    "archived": true
+    "category": "Guild Halls"
   }
 ]
