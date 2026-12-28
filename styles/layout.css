@@ -29,7 +29,7 @@
 
 .tcat-sub {
     font-weight: normal;
-    color: #cfc8ee;
+    color: #9aa3b5;
 }
 
 .thead td,
@@ -54,7 +54,7 @@ td.thead {
 }
 
 .header-table td.logo-cell {
-    background: linear-gradient(#1a1630, #0d0b18);
+    background: linear-gradient(var(--tcat-top), var(--tcat-bottom));
     padding: 16px 14px;
     vertical-align: middle;
 }
@@ -63,7 +63,7 @@ td.thead {
     font-family: Georgia, 'Times New Roman', serif;
     font-size: 26px;
     font-weight: bold;
-    color: #e9e4ff;
+    color: var(--tcat-text);
     letter-spacing: 0.02em;
 }
 
@@ -73,7 +73,7 @@ td.thead {
 }
 
 .site-tagline {
-    color: var(--text-soft);
+    color: #9aa3b5;
     font-size: 10px;
     margin-top: 2px;
 }
@@ -90,16 +90,18 @@ td.thead {
 }
 
 .navbar td.navbar-cell {
-    background: var(--thead);
+    background: linear-gradient(var(--nav-top), var(--nav-bottom));
     padding: 6px 8px;
 }
 
 .navbar a {
     font-weight: bold;
+    color: var(--text);
+    text-transform: uppercase;
 }
 
 .navbar a.active {
-    color: var(--link-hover);
+    color: var(--accent);
     text-decoration: underline;
 }
 
@@ -109,6 +111,7 @@ td.thead {
 }
 
 .crumbs td.crumbs-cell {
+    background: var(--thead);
     padding: 6px 8px;
 }
 
@@ -145,7 +148,7 @@ td.thead {
 .avatar {
     display: block;
     object-fit: cover;
-    background: #2a2a2a;
+    background: #3a3a3a;
     border: 1px solid var(--border);
 }
 
@@ -172,7 +175,7 @@ td.thead {
 
 .site-footer {
     text-align: center;
-    color: var(--text-soft);
+    color: #9aa3b5;
     margin-top: 6px;
 }
 
