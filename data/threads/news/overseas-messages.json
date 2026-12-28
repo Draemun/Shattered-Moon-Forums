@@ -1,0 +1,106 @@
+{
+  "id": "news/overseas-messages",
+  "board": "news",
+  "title": "Overseas messages, relayed from the harbour office",
+  "posts": [
+    {
+      "id": "1",
+      "author": "boardmod_ren",
+      "date": "2021-12-29T08:00:00",
+      "text": "The harbour office is passing on messages from overseas as they come in. I'll post them here as they arrive.\n\nPlease don't reply with questions in this thread, use General. Families are trying to read this.",
+      "agree": 88,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "boardmod_ren",
+      "date": "2021-12-29T09:40:00",
+      "text": "OSTREL, by harbour radio:\n\n\"Cliffs falling into the sea along the whole east face. The sky is the same as yours. Send ships if you have any. We know you won't have any.\"",
+      "agree": 34,
+      "disagree": 0
+    },
+    {
+      "id": "3",
+      "author": "boardmod_ren",
+      "date": "2021-12-29T12:15:00",
+      "text": "SUNDMARK, by harbour radio:\n\n\"The islands are moving. Not the water. The islands.\"",
+      "agree": 21,
+      "disagree": 0
+    },
+    {
+      "id": "4",
+      "author": "boardmod_ren",
+      "date": "2021-12-29T17:00:00",
+      "text": "KAELITH, by harbour radio, repeated three times:\n\n\"Sand is falling up.\"",
+      "agree": 25,
+      "disagree": 0
+    },
+    {
+      "id": "5",
+      "author": "boardmod_ren",
+      "date": "2021-12-30T01:30:00",
+      "corrupted": "partial",
+      "text": "MERROWE, by harbour radio, partial:\n\n\"▒▒▒ the moon ▒▒▒▒▒▒▒ we see it too ▒▒▒▒▒▒▒▒ the forest is ▒▒▒▒▒▒▒ eyes ▒▒▒▒▒ in the trees\"",
+      "agree": 0,
+      "disagree": 0
+    },
+    {
+      "id": "6",
+      "author": "boardmod_ren",
+      "date": "2021-12-30T03:00:00",
+      "text": "VARNMARK: nothing since yesterday morning. The last message the harbour has is \"The ice is singing.\"",
+      "agree": 30,
+      "disagree": 0
+    },
+    {
+      "id": "7",
+      "author": "boardmod_ren",
+      "date": "2021-12-31T10:00:00",
+      "text": "ENNOR: Ennor has not answered at all. The harbour has been calling them since the 28th.",
+      "agree": 27,
+      "disagree": 0
+    },
+    {
+      "id": "8",
+      "author": "boardmod_ren",
+      "date": "2022-01-02T19:44:00",
+      "text": "The harbour relay is down. Ostrel stopped in the middle of a sentence.\n\nI'm leaving this thread open in case anything comes through.",
+      "agree": 61,
+      "disagree": 0
+    },
+    {
+      "id": "9",
+      "author": "▒▒▒▒▒▒",
+      "date": "2022-03-14T00:00:00",
+      "corrupted": "partial",
+      "text": "▒▒▒ ostrel ▒▒▒▒▒▒ the sea is gone ▒▒▒▒ we can see your coast ▒▒▒▒▒▒▒▒ we are going to walk ▒▒▒",
+      "agree": 0,
+      "disagree": 0
+    },
+    {
+      "id": "10",
+      "author": "▒▒▒▒▒▒",
+      "date": "2022-07-08T00:00:00",
+      "corrupted": "partial",
+      "text": "▒▒▒▒▒▒▒▒▒▒ is anyone ▒▒▒▒ calden ▒▒▒▒▒▒▒▒▒▒▒▒ there is no ▒▒▒▒ between us anymore",
+      "agree": 0,
+      "disagree": 0
+    },
+    {
+      "id": "11",
+      "author": "▒▒▒▒▒▒",
+      "corrupted": "unreadable",
+      "text": "",
+      "agree": 0,
+      "disagree": 0
+    },
+    {
+      "id": "12",
+      "author": "boardmod_ren",
+      "date": "2026-11-01T12:00:00",
+      "text": "Reopening this thread for the record.\n\nIf you're from overseas and you're reading this: there is no overseas anymore. Find the Guild. They'll help you find whoever is left.",
+      "agree": 120,
+      "disagree": 0
+    }
+  ]
+}

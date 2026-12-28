@@ -1,0 +1,68 @@
+{
+  "id": "merchant-guild/overseas-trade",
+  "board": "merchant-guild",
+  "title": "Overseas trade - what's coming in this season",
+  "posts": [
+    {
+      "id": "1",
+      "author": "harbourmaster_odo",
+      "date": "2005-05-03T06:30:00",
+      "text": "What's due in at Bridgetown docks from overseas this season:\n\n- Ostrel: tea, cliff slate, and those little glass lamps everyone pretends they don't want. Grey Gull, every fourth day across the strait.\n- Merrowe: timber, wool, and more paperwork than the timber weighs. Three weeks each way.\n- Sundmark: fruit we can't grow, spices we can't pronounce. The islands send whatever is ripe.\n- Kaelith: glass sand, salt, and Sandile who stow away in the salt. Check your salt.\n- Varnmark: furs and ice-fish, twice a year, when the northern channel thaws.\n- Ennor: nothing. Two months by sea. One ship a year, if that.\n\nCalden exports go out on the same ships. Register at the harbour office.",
+      "agree": 31,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "copperscale",
+      "date": "2005-05-03T08:00:12",
+      "text": "Guild members get first refusal on Merrowe timber. Everyone else may have what is left, which will be the knots.",
+      "agree": 12,
+      "disagree": 6,
+      "replyTo": "1"
+    },
+    {
+      "id": "3",
+      "author": "bridgetown_bargains",
+      "date": "2005-05-03T09:20:40",
+      "text": "i will take the stowaway sandile. they are better company than copperscale",
+      "agree": 40,
+      "disagree": 0,
+      "replyTo": "1"
+    },
+    {
+      "id": "4",
+      "author": "harbourmaster_odo",
+      "date": "2005-05-03T09:35:02",
+      "text": "Stowaways must also register at the harbour office.",
+      "agree": 35,
+      "disagree": 0,
+      "replyTo": "3"
+    },
+    {
+      "id": "5",
+      "author": "wanderfoot",
+      "date": "2005-05-04T17:10:28",
+      "text": "Has anyone ever actually been to Ennor? I've met fliers who've done Varnmark. Nobody who's done Ennor.",
+      "agree": 14,
+      "disagree": 0
+    },
+    {
+      "id": "6",
+      "author": "harbourmaster_odo",
+      "date": "2005-05-04T18:00:00",
+      "text": "I've met one sailor who has. He wouldn't say much except that the coast is very quiet, and the people are kind, and he didn't want to stay.",
+      "agree": 22,
+      "disagree": 0,
+      "replyTo": "5"
+    },
+    {
+      "id": "7",
+      "author": "harbourmaster_odo",
+      "date": "2021-12-29T07:20:00",
+      "corrupted": "partial",
+      "text": "▒▒▒ no ships in ▒▒▒▒ no ships out ▒▒▒▒▒▒▒▒▒▒▒ the strait is ▒▒▒▒▒▒▒▒ narrower",
+      "agree": 0,
+      "disagree": 0
+    }
+  ]
+}
