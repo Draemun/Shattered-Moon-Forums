@@ -108,3 +108,37 @@
         height: 60px;
     }
 }
+
+.post-corrupted .post-body {
+    background: var(--alt2);
+}
+
+.post-corrupt {
+    font-family: 'Courier New', monospace;
+    color: var(--text-soft);
+    letter-spacing: 0.5px;
+}
+
+.post-damaged {
+    border: 1px dashed var(--frame);
+    background: var(--well);
+    padding: 10px 12px;
+}
+
+.post-open {
+    margin-top: 6px;
+    font: inherit;
+    font-size: 11px;
+    padding: 2px 8px;
+    cursor: pointer;
+}
+
+.post-open:disabled {
+    cursor: default;
+}
+
+.post-error {
+    margin-top: 6px;
+    color: var(--disagree);
+    font-weight: bold;
+}
