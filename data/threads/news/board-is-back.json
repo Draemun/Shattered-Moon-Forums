@@ -1,0 +1,42 @@
+{
+  "id": "news/board-is-back",
+  "board": "news",
+  "title": "We're back. Mostly.",
+  "posts": [
+    {
+      "id": "1",
+      "author": "boardmod_ren",
+      "date": "2026-11-01T09:00:00",
+      "text": "The board is back up, through the Guild relay at Last Haven.\n\nMost of the old data survived. A lot of it didn't. You'll find posts that are damaged and threads that won't open. We're not deleting any of them. Some of those are the last thing someone ever wrote.\n\nIf you're reading this, you made it through year one. Say hello in General.",
+      "agree": 210,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "fernleaf",
+      "date": "2026-11-01T09:40:15",
+      "text": "hello",
+      "agree": 64,
+      "disagree": 0,
+      "replyTo": "1"
+    },
+    {
+      "id": "3",
+      "author": "keshari_kev",
+      "date": "2026-11-01T10:02:33",
+      "text": "hello. still here",
+      "agree": 58,
+      "disagree": 0,
+      "replyTo": "1"
+    },
+    {
+      "id": "4",
+      "author": "oldmanroot",
+      "date": "2026-11-01T11:00:00",
+      "text": "still old. still here",
+      "agree": 61,
+      "disagree": 0,
+      "replyTo": "1"
+    }
+  ]
+}

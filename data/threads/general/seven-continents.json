@@ -1,0 +1,91 @@
+{
+  "id": "general/seven-continents",
+  "board": "general",
+  "title": "which continent would you move to",
+  "posts": [
+    {
+      "id": "1",
+      "author": "keshari_kev",
+      "date": "2018-06-11T19:00:00",
+      "text": "hypothetical. you have to leave calden, you get one ship ticket, where are you going",
+      "agree": 14,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "oldmanroot",
+      "date": "2018-06-11T19:20:31",
+      "text": "nowhere. calden has everything. the rest is just more of calden with worse food",
+      "agree": 9,
+      "disagree": 12,
+      "replyTo": "1"
+    },
+    {
+      "id": "3",
+      "author": "fernleaf",
+      "date": "2018-06-11T19:45:12",
+      "text": "ostrel. cliff cities, tea everywhere, and you can see calden on a clear day so i wouldnt even be homesick",
+      "agree": 22,
+      "disagree": 0
+    },
+    {
+      "id": "4",
+      "author": "tailwind_tal",
+      "date": "2018-06-11T20:02:40",
+      "text": "varnmark. hardest flying on miralen. the wind off the ice tells you exactly what it thinks of you",
+      "agree": 15,
+      "disagree": 1
+    },
+    {
+      "id": "5",
+      "author": "velto_fan_club",
+      "date": "2018-06-11T20:30:09",
+      "text": "SUNDMARK. they run path races across the island bridges. THE ISLAND BRIDGES",
+      "agree": 31,
+      "disagree": 2
+    },
+    {
+      "id": "6",
+      "author": "mossbloom",
+      "date": "2018-06-11T21:00:44",
+      "text": "merrowe. my sister moved there years ago, she says the forests go on forever. sprig wants to see the trees",
+      "agree": 18,
+      "disagree": 0
+    },
+    {
+      "id": "7",
+      "author": "keshari_kev",
+      "date": "2018-06-11T21:10:20",
+      "text": "nobody said kaelith or ennor",
+      "agree": 7,
+      "disagree": 0
+    },
+    {
+      "id": "8",
+      "author": "oldmanroot",
+      "date": "2018-06-11T21:12:03",
+      "text": "nobody goes to ennor. its two months on a ship and when you get there everyone is very polite and you want to come home",
+      "agree": 25,
+      "disagree": 0,
+      "replyTo": "7"
+    },
+    {
+      "id": "9",
+      "author": "boardmod_ren",
+      "date": "2018-06-11T22:00:00",
+      "text": "Kaelith. Desert sky at night. You've never seen stars like it.",
+      "agree": 19,
+      "disagree": 0,
+      "replyTo": "7"
+    },
+    {
+      "id": "10",
+      "author": "▒▒▒▒▒▒",
+      "date": "2021-12-29T09:12:00",
+      "corrupted": "partial",
+      "text": "▒▒▒▒ one ticket ▒▒▒▒▒▒▒▒▒ no ships ▒▒▒▒▒▒▒▒ there will only be ▒▒▒▒ one",
+      "agree": 0,
+      "disagree": 0
+    }
+  ]
+}
