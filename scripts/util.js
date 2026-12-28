@@ -32,12 +32,12 @@ function dateParts(value) {
 
 function formatDate(value) {
   const p = dateParts(value)
-  return p ? `${p.y}/${p.mo}/${p.d} at ${p.h}:${p.mi}:${p.s}` : esc(value)
+  return p ? `XX${p.y.slice(2)}/${p.mo}/${p.d} at ${p.h}:${p.mi}:${p.s}` : esc(value)
 }
 
 function formatDay(value) {
   const p = dateParts(value)
-  return p ? `${p.y}/${p.mo}/${p.d}` : esc(value)
+  return p ? `XX${p.y.slice(2)}/${p.mo}/${p.d}` : esc(value)
 }
 
 function shorten(text, max) {
@@ -67,7 +67,7 @@ function renderPost(markdown, profiles) {
     const profile = profiles.find(p => String(p.username).toLowerCase() === name.toLowerCase())
     return profile ? `${before}<a class="mention" href="#profile/${esc(profile.id)}">@${esc(profile.username)}</a>` : all
   })
-  return safeLinks(marked.parse(withMentions))
+  return safeLinks(marked.parse(withMentions, { breaks: true }))
 }
 
 function profileOf(profiles, id) {

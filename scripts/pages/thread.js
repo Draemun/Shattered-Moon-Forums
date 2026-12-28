@@ -50,7 +50,7 @@ function userInfo(author) {
 
 function postView(post, index, thread, profiles) {
   const author = profileOf(profiles, post.author)
-  const date = post.date ? formatDate(post.date) : '????/??/?? at ??:??:??'
+  const date = post.date ? formatDate(post.date) : 'XX??/??/?? at ??:??:??'
   return `<table class="tborder post${post.corrupted ? ' post-corrupted' : ''}" id="post-${esc(post.id)}" cellspacing="1" cellpadding="0">
     <tr>
       <td class="thead post-head" colspan="2">
