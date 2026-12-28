@@ -69,6 +69,23 @@
       "text": "Stone 22. R, E, M, E, M, B, E, R.\n\nTheories now?",
       "agree": 0,
       "disagree": 0
+    },
+    {
+      "id": "9",
+      "author": "archivist_quill",
+      "date": "2021-12-29T03:34:02",
+      "corrupted": "partial",
+      "text": "Inkblot, where are you posting from. The library is ▒▒▒▒▒▒▒▒▒\n\nThe stones are ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒ all of them, every letter ▒▒▒▒▒ at once ▒▒▒▒▒▒▒▒▒▒",
+      "agree": 0,
+      "disagree": 0
+    },
+    {
+      "id": "10",
+      "author": "inkblot",
+      "corrupted": "unreadable",
+      "text": "",
+      "agree": 0,
+      "disagree": 0
     }
   ]
 }

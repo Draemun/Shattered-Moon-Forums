@@ -87,3 +87,8 @@
         display: none;
     }
 }
+
+.title-corrupt {
+    font-family: 'Courier New', monospace;
+    color: var(--text-soft);
+}
