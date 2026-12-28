@@ -89,7 +89,7 @@ td.thead {
 }
 
 .header-table td.welcome-cell {
-    width: 210px;
+    width: 260px;
     vertical-align: middle;
     text-align: right;
     color: var(--tcat-text);
@@ -105,7 +105,12 @@ td.thead {
 }
 
 .welcome {
-    font-size: 11px;
+    font-size: 15px;
+}
+
+.welcome-cell .smallfont {
+    font-size: 13px;
+    margin-top: 2px;
 }
 
 .navbar td.navbar-cell {
