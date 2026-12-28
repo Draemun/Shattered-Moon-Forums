@@ -1,5 +1,5 @@
 [
   { "slug": "news", "title": "News", "description": "Announcements from the forum team.", "category": "Main" },
-  { "slug": "general", "title": "General", "description": "Talk about anything.", "category": "Community" },
+  { "slug": "general", "title": "General", "category": "Community" },
   { "slug": "blogs", "title": "Blogs", "description": "Members' own posts and stories.", "category": "Community" }
 ]
