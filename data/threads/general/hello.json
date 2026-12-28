@@ -1,0 +1,24 @@
+{
+  "id": "general/hello",
+  "board": "general",
+  "title": "Hello?",
+  "posts": [
+    {
+      "id": "1",
+      "author": "newmember",
+      "date": "2001-05-13T10:02:11",
+      "text": "Is anyone here? This is a sample thread.",
+      "agree": 3,
+      "disagree": 1
+    },
+    {
+      "id": "2",
+      "author": "admin",
+      "date": "2001-05-13T11:30:25",
+      "replyTo": "1",
+      "text": "Yes.\n\nWelcome aboard.",
+      "agree": 5,
+      "disagree": 0
+    }
+  ]
+}

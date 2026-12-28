@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <title>Forums</title>
+    <link rel="stylesheet" href="styles/base.css?v=1">
+    <link rel="stylesheet" href="styles/layout.css?v=1">
+    <link rel="stylesheet" href="styles/home.css?v=1">
+    <link rel="stylesheet" href="styles/thread.css?v=1">
+    <link rel="stylesheet" href="styles/profile.css?v=1">
+    <link rel="stylesheet" href="styles/content.css?v=1">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+    <div class="stars" aria-hidden="true"></div>
+
+    <div class="page">
+        <header class="site-header">
+            <a href="#home" class="site-title" id="siteTitle">Forums</a>
+        </header>
+
+        <nav class="site-nav">
+            <div class="nav-group" id="navLeft"></div>
+            <div class="nav-group" id="navRight"></div>
+        </nav>
+
+        <main id="app"></main>
+
+        <footer class="site-footer" id="siteFooter"></footer>
+    </div>
+
+    <script src="scripts/util.js?v=1"></script>
+    <script src="scripts/data.js?v=1"></script>
+    <script src="scripts/pages/home.js?v=1"></script>
+    <script src="scripts/pages/thread.js?v=1"></script>
+    <script src="scripts/pages/profile.js?v=1"></script>
+    <script src="scripts/pages/page.js?v=1"></script>
+    <script src="scripts/router.js?v=1"></script>
+</body>
+</html>

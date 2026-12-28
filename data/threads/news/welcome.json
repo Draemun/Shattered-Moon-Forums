@@ -1,0 +1,15 @@
+{
+  "id": "news/welcome",
+  "board": "news",
+  "title": "Welcome to the forums",
+  "posts": [
+    {
+      "id": "1",
+      "author": "admin",
+      "date": "2001-05-13T09:50:35",
+      "text": "Hello everyone, and welcome. This is a sample thread.\n\nRead the rules, say hi to @newmember, and have fun.",
+      "agree": 12,
+      "disagree": 0
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "news/welcome",
+    "board": "news",
+    "title": "Welcome to the forums",
+    "author": "admin",
+    "date": "2001-05-13T09:50:35",
+    "lastDate": "2001-05-13T09:50:35",
+    "agree": 12,
+    "disagree": 0,
+    "replies": 0,
+    "pinned": true,
+    "excerpt": "Hello everyone, and welcome. This is a sample thread."
+  },
+  {
+    "id": "general/hello",
+    "board": "general",
+    "title": "Hello?",
+    "author": "newmember",
+    "date": "2001-05-13T10:02:11",
+    "lastDate": "2001-05-13T11:30:25",
+    "agree": 3,
+    "disagree": 1,
+    "replies": 1,
+    "excerpt": "Is anyone here? This is a sample thread."
+  }
+]

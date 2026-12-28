@@ -1,0 +1,124 @@
+.profile-columns {
+    display: grid;
+    grid-template-columns: 175px 1fr;
+    gap: 12px;
+    align-items: start;
+}
+
+.profile-side,
+.profile-main {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 0;
+}
+
+.profile-username {
+    font-weight: bold;
+    font-size: 15px;
+    margin-top: 6px;
+    overflow-wrap: anywhere;
+}
+
+.profile-card .rank {
+    font-weight: bold;
+    font-size: 13px;
+    color: var(--accent);
+}
+
+.profile-stats {
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+.profile-stats div {
+    display: flex;
+    gap: 4px;
+}
+
+.profile-stats dt {
+    font-weight: bold;
+}
+
+.profile-rep dt {
+    font-weight: bold;
+}
+
+.friends h2 {
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.friend {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    background: var(--card);
+    border-radius: var(--radius);
+    padding: 8px;
+    margin-bottom: 6px;
+    font-size: 12px;
+    font-weight: bold;
+    color: var(--text);
+    overflow-wrap: anywhere;
+}
+
+.friend:hover {
+    background: var(--card-hover);
+    text-decoration: none;
+}
+
+.profile-bio {
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.profile-bio p + p {
+    margin-top: 8px;
+}
+
+.profile-threads {
+    max-height: 620px;
+    overflow-y: auto;
+}
+
+.profile-thread {
+    display: block;
+    background: var(--card);
+    border-radius: var(--radius);
+    padding: 8px 10px;
+    margin-bottom: 8px;
+    color: var(--text);
+}
+
+.profile-thread:hover {
+    background: var(--card-hover);
+    text-decoration: none;
+}
+
+.profile-thread-title {
+    font-size: 17px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.profile-thread-excerpt {
+    font-size: 13px;
+}
+
+@media (max-width: 640px) {
+    .profile-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-card {
+        display: grid;
+        grid-template-columns: 96px 1fr;
+        column-gap: 12px;
+    }
+
+    .profile-card .avatar-profile {
+        grid-row: span 4;
+    }
+}

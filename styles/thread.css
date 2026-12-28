@@ -1,0 +1,137 @@
+.layout-thread {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.post {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 14px;
+    margin-bottom: 12px;
+    transition: box-shadow 0.3s;
+}
+
+.post.flash {
+    box-shadow: 0 0 0 2px var(--accent);
+}
+
+.post-author {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.post-username {
+    color: var(--text);
+    font-size: 15px;
+    margin-top: 6px;
+    overflow-wrap: anywhere;
+}
+
+.post-votes {
+    margin-top: 8px;
+}
+
+.post-body {
+    min-width: 0;
+}
+
+.thread-title {
+    font-size: 26px;
+    line-height: 1.15;
+}
+
+.post-date {
+    font-size: 11px;
+    color: var(--text-soft);
+    margin-bottom: 14px;
+}
+
+.post-reply {
+    display: block;
+    font-size: 11px;
+    font-style: italic;
+    color: var(--text-soft);
+    margin: -8px 0 12px;
+}
+
+.post-notice {
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.post-text {
+    overflow-wrap: anywhere;
+}
+
+.post-text p + p,
+.post-text p + ul,
+.post-text ul + p {
+    margin-top: 12px;
+}
+
+.post-text ul,
+.post-text ol {
+    padding-left: 22px;
+}
+
+.post-text blockquote {
+    border-left: 3px solid #9aa1ae;
+    padding-left: 10px;
+    color: var(--text-soft);
+}
+
+.post-text code {
+    background: rgba(0, 0, 0, 0.08);
+    padding: 0 3px;
+    border-radius: 3px;
+}
+
+.mention {
+    font-weight: bold;
+}
+
+.post-images {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.post-images img {
+    max-height: 260px;
+    border: 1px solid #9aa1ae;
+}
+
+@media (max-width: 640px) {
+    .post {
+        grid-template-columns: 1fr;
+    }
+
+    .post-author {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 4px 10px;
+    }
+
+    .post-author .avatar-large {
+        width: 56px;
+        height: 56px;
+    }
+
+    .post-username {
+        margin-top: 0;
+    }
+
+    .post-votes {
+        margin-top: 0;
+        margin-left: auto;
+    }
+
+    .thread-title {
+        font-size: 21px;
+    }
+}

@@ -1,0 +1,113 @@
+.layout-home {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 90px;
+    align-items: start;
+}
+
+.layout-home.no-notice {
+    grid-template-columns: 1fr;
+}
+
+.notice {
+    font-size: 13px;
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+}
+
+.notice p + p {
+    margin-top: 8px;
+}
+
+.board-head {
+    padding: 4px 4px 10px;
+}
+
+.board-head h1 {
+    font-size: 18px;
+}
+
+.board-head p {
+    color: var(--text-soft);
+    font-size: 12px;
+}
+
+.thread-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.thread-card {
+    display: block;
+    background: var(--card);
+    border-radius: var(--radius);
+    padding: 10px;
+    color: var(--text);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+    transition: background 0.15s;
+}
+
+.thread-card:hover {
+    background: var(--card-hover);
+    text-decoration: none;
+}
+
+.thread-card.pinned {
+    outline: 1px solid var(--accent);
+}
+
+.card-author {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    margin-bottom: 10px;
+    min-width: 0;
+}
+
+.card-username {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.card-title {
+    font-weight: bold;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.card-votes .vote-label {
+    font-size: 9px;
+}
+
+.card-votes .vote-count {
+    font-size: 11px;
+}
+
+@media (max-width: 1000px) {
+    .layout-home {
+        gap: 20px;
+    }
+
+    .thread-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 760px) {
+    .layout-home {
+        grid-template-columns: 1fr;
+    }
+
+    .thread-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 420px) {
+    .thread-grid {
+        grid-template-columns: 1fr;
+    }
+}
