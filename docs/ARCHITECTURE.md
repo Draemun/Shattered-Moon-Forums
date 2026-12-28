@@ -192,3 +192,14 @@ One summary per thread:
 ## Caching after changes
 
 Phones keep old copies of CSS and JS. `index.html` loads each with a version number (`styles/home.css?v=5`). **Raise the number whenever you change that file.** Data files are always loaded fresh.
+
+## What err. writes
+
+err. (the Discord bot) changes this repo through GitHub, one commit at a time. Its commits end with `(via err., by name)`, or `(via err., by the forum mirror)` for threads copied from Discord.
+
+- **New threads** come from the Discord forum. A thread goes up when it's closed there: its file in `data/threads/<board>/`, its line in `threads.json`, and any images in `assets/posts/<board>/<thread>/`. Posts get the next free number as `id`.
+- **Dates** are in-world. The thread's era picks the first date, and later posts keep the real gaps between the Discord messages.
+- **The board** is the Discord thread's first tag that matches a board that isn't archived, or `general`.
+- **Characters** are added to `profiles.json` with `/character create`. `character` holds the roster name or the handle, never anything about the member behind it.
+- **Edits by hand** are safe: err. reads each file again right before it commits and changes only what it needs. On a mirrored thread, an edit made in Discord later replaces that post's `text` again, so fix mirrored posts with `/forum post edit`, which updates both.
+- **Hidden things** (`/forum post hide`, `/forum thread hide`) are taken out of the files and kept by err. until they're shown again. Anything that was ever committed stays in the repo's history, so a reveal stays secret only if it's hidden before it first goes up.
