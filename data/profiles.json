@@ -593,5 +593,19 @@
       "negative": 0
     },
     "friends": []
+  },
+  {
+    "id": "rye-bread",
+    "character": "Rye_Bread",
+    "username": "Rye_Bread",
+    "icon": "",
+    "bio": "",
+    "joined": "",
+    "posts": 0,
+    "rep": {
+      "positive": 0,
+      "negative": 0
+    },
+    "friends": []
   }
 ]
