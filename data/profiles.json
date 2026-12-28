@@ -405,5 +405,37 @@
       "keshari_kev",
       "oldmanroot"
     ]
+  },
+  {
+    "id": "prof_tallow",
+    "character": "",
+    "username": "prof_tallow",
+    "rank": "Lecturer",
+    "icon": "",
+    "bio": "Lecturer in Harmony Age texts. I read what is written, not what is wished.",
+    "joined": "2001-09-03",
+    "posts": 980,
+    "rep": {
+      "positive": 410,
+      "negative": 205
+    },
+    "friends": [
+      "archivist_quill"
+    ]
+  },
+  {
+    "id": "brother_halden",
+    "character": "",
+    "username": "brother_halden",
+    "rank": "Member",
+    "icon": "",
+    "bio": "Rings of Light, Keshari. The light is patient.",
+    "joined": "2004-11-01",
+    "posts": 41,
+    "rep": {
+      "positive": 12,
+      "negative": 58
+    },
+    "friends": []
   }
 ]
