@@ -3,14 +3,30 @@
   "tagline": "The place to talk about everything",
   "noticeTitle": "Announcement",
   "notice": "Welcome to the forums. Please read the [rules](#page/rules) before posting, and be nice to each other.",
-  "footer": "All times are server time.",
-  "poweredBy": "Powered by ForumBoard 2.0.3",
   "nav": [
-    { "label": "Home", "route": "home" },
-    { "label": "News", "route": "board/news" },
-    { "label": "Blogs", "route": "board/blogs" },
-    { "label": "Rules", "route": "page/rules" },
-    { "label": "Contact", "route": "page/contact" },
-    { "label": "Login/Sign up", "route": "page/login" }
+    {
+      "label": "Home",
+      "route": "home"
+    },
+    {
+      "label": "News",
+      "route": "board/news"
+    },
+    {
+      "label": "Blogs",
+      "route": "board/blogs"
+    },
+    {
+      "label": "Rules",
+      "route": "page/rules"
+    },
+    {
+      "label": "Contact",
+      "route": "page/contact"
+    },
+    {
+      "label": "Login/Sign up",
+      "route": "page/login"
+    }
   ]
 }

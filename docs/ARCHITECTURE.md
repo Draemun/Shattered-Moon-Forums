@@ -82,8 +82,8 @@ err. keeps these in step. When editing by hand, keep them in step too: a new thr
   "tagline": "Small text under the title",
   "noticeTitle": "Announcement",
   "notice": "Markdown shown in a box at the top of the home page. Leave it empty for no box.",
-  "footer": "First footer line",
-  "poweredBy": "Second footer line",
+  "footer": "Optional line at the bottom of every page. Leave it out for none",
+  "poweredBy": "Optional second bottom line",
   "nav": [{ "label": "Home", "route": "home" }, { "label": "News", "route": "board/news" }]
 }
 ```
