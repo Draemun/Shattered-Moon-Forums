@@ -1,0 +1,57 @@
+{
+  "id": "scholars-guild/phanteon-stones",
+  "board": "scholars-guild",
+  "title": "Unown script on the Phanteon stones - transcription thread",
+  "posts": [
+    {
+      "id": "1",
+      "author": "archivist_quill",
+      "date": "1999-05-21T10:00:00",
+      "text": "Post your rubbings here, one stone per post, with the stone number from the survey.\n\nPlease do not guess the meaning in the same post as the rubbing. Rubbings first, theories later.",
+      "agree": 15,
+      "disagree": 0
+    },
+    {
+      "id": "2",
+      "author": "inkblot",
+      "date": "1999-05-23T14:37:11",
+      "text": "Stone 14. Letters I'm sure of: R, E, M, E, M. The rest is worn.",
+      "agree": 8,
+      "disagree": 0
+    },
+    {
+      "id": "3",
+      "author": "archivist_quill",
+      "date": "1999-05-23T16:02:54",
+      "text": "Thank you. That is the fourth stone with that same opening. Do not read anything into it yet.",
+      "agree": 6,
+      "disagree": 0,
+      "replyTo": "2"
+    },
+    {
+      "id": "4",
+      "author": "inkblot",
+      "date": "1999-05-23T16:10:20",
+      "text": "Is it 'remember'?",
+      "agree": 3,
+      "disagree": 1
+    },
+    {
+      "id": "5",
+      "author": "archivist_quill",
+      "date": "1999-05-23T16:11:02",
+      "text": "Theories later, Inkblot.",
+      "agree": 19,
+      "disagree": 0,
+      "replyTo": "4"
+    },
+    {
+      "id": "6",
+      "author": "inkblot",
+      "date": "2006-05-02T03:33:33",
+      "text": "Stone 22. R, E, M, E, M, B, E, R.\n\nTheories now?",
+      "agree": 0,
+      "disagree": 0
+    }
+  ]
+}

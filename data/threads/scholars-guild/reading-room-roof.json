@@ -1,0 +1,32 @@
+{
+  "id": "scholars-guild/reading-room-roof",
+  "board": "scholars-guild",
+  "title": "Library hours and the reading room roof",
+  "posts": [
+    {
+      "id": "1",
+      "author": "archivist_quill",
+      "date": "2004-10-02T09:30:00",
+      "text": "The reading room is closed until the roof is fixed. The Builders say two weeks.\n\nThe Builders said two weeks in August.",
+      "agree": 23,
+      "disagree": 2
+    },
+    {
+      "id": "2",
+      "author": "stonemason_garr",
+      "date": "2004-10-02T12:44:18",
+      "text": "The Builders say two weeks and mean it this time. The slate came in.",
+      "agree": 7,
+      "disagree": 4
+    },
+    {
+      "id": "3",
+      "author": "archivist_quill",
+      "date": "2004-10-02T13:05:40",
+      "text": "I will believe it when it stops raining on the encyclopedia.",
+      "agree": 28,
+      "disagree": 0,
+      "replyTo": "2"
+    }
+  ]
+}
